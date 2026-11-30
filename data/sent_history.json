@@ -1,36 +1,4 @@
 {
-  "https://unstop.com/workshops-webinars/cracking-technical-interviews-a-practical-guide-for-college-students-techbairn-1785073": {
-    "title": "Cracking Technical Interviews: A Practical Guide for College Students",
-    "normalized_title": "cracking technical interviews a practical guide for college students",
-    "original_url": "https://unstop.com/workshops-webinars/cracking-technical-interviews-a-practical-guide-for-college-students-techbairn-1785073",
-    "canonical_url": "https://unstop.com/workshops-webinars/cracking-technical-interviews-a-practical-guide-for-college-students-techbairn-1785073",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-10-31T09:50:55.658730+00:00",
-    "metadata": {
-      "title": "Cracking Technical Interviews: A Practical Guide for College Students",
-      "url": "https://unstop.com/workshops-webinars/cracking-technical-interviews-a-practical-guide-for-college-students-techbairn-1785073",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/communications-in-political-campaign-fore-centre-for-political-leadership-and-governance-1785648": {
-    "title": "Communications in Political Campaign",
-    "normalized_title": "communications in political campaign",
-    "original_url": "https://unstop.com/workshops-webinars/communications-in-political-campaign-fore-centre-for-political-leadership-and-governance-1785648",
-    "canonical_url": "https://unstop.com/workshops-webinars/communications-in-political-campaign-fore-centre-for-political-leadership-and-governance-1785648",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-10-31T09:50:55.658764+00:00",
-    "metadata": {
-      "title": "Communications in Political Campaign",
-      "url": "https://unstop.com/workshops-webinars/communications-in-political-campaign-fore-centre-for-political-leadership-and-governance-1785648",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://techexevent.com/global": {
     "title": "TechEx Global",
     "normalized_title": "techex global",
@@ -3082,6 +3050,166 @@
     "metadata": {
       "title": "Coffee with SIBM | Edition 21 | Bengaluru | 9th Dec",
       "url": "https://unstop.com/workshops-webinars/coffee-with-sibm-edition-21-bengaluru-coffee-with-sibm-edition-21-sibm-pune-1833926",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123": {
+    "title": "ROBOTICS",
+    "normalized_title": "robotics",
+    "original_url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123",
+    "canonical_url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.901970+00:00",
+    "metadata": {
+      "title": "ROBOTICS",
+      "url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1834576": {
+    "title": "From Coding Practice to Job Offer: Mastering the Software Engineering Interview",
+    "normalized_title": "from coding practice to job offer mastering the software engineering interview",
+    "original_url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1834576",
+    "canonical_url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1834576",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902000+00:00",
+    "metadata": {
+      "title": "From Coding Practice to Job Offer: Mastering the Software Engineering Interview",
+      "url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1834576",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/marketing-through-stories-connecting-brands-with-consumers-markhub24-1836061": {
+    "title": "Marketing Through Stories: Connecting Brands with Consumers",
+    "normalized_title": "marketing through stories connecting brands with consumers",
+    "original_url": "https://unstop.com/workshops-webinars/marketing-through-stories-connecting-brands-with-consumers-markhub24-1836061",
+    "canonical_url": "https://unstop.com/workshops-webinars/marketing-through-stories-connecting-brands-with-consumers-markhub24-1836061",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902016+00:00",
+    "metadata": {
+      "title": "Marketing Through Stories: Connecting Brands with Consumers",
+      "url": "https://unstop.com/workshops-webinars/marketing-through-stories-connecting-brands-with-consumers-markhub24-1836061",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/start-your-cyber-security-career-in-2026-skills-tools-roles-explained-by-an-industry-expert-raisetech-1836181": {
+    "title": "Start Your Cyber Security Career in 2026: Skills, Tools & Roles Explained by an Industry Expert",
+    "normalized_title": "start your cyber security career in 2026 skills tools roles explained by an industry expert",
+    "original_url": "https://unstop.com/workshops-webinars/start-your-cyber-security-career-in-2026-skills-tools-roles-explained-by-an-industry-expert-raisetech-1836181",
+    "canonical_url": "https://unstop.com/workshops-webinars/start-your-cyber-security-career-in-2026-skills-tools-roles-explained-by-an-industry-expert-raisetech-1836181",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902032+00:00",
+    "metadata": {
+      "title": "Start Your Cyber Security Career in 2026: Skills, Tools & Roles Explained by an Industry Expert",
+      "url": "https://unstop.com/workshops-webinars/start-your-cyber-security-career-in-2026-skills-tools-roles-explained-by-an-industry-expert-raisetech-1836181",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807": {
+    "title": "AI Won't Replace You. But Someone Using AI Will",
+    "normalized_title": "ai wont replace you but someone using ai will",
+    "original_url": "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902045+00:00",
+    "metadata": {
+      "title": "AI Won't Replace You. But Someone Using AI Will",
+      "url": "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-science-with-ai-career-roadmap-from-a-working-industry-professional-free-live-webinar-raisetech-1836094": {
+    "title": "Data Science with AI: Career Roadmap from a Working Industry Professional – Free Live Webinar",
+    "normalized_title": "data science with ai career roadmap from a working industry professional free live webinar",
+    "original_url": "https://unstop.com/workshops-webinars/data-science-with-ai-career-roadmap-from-a-working-industry-professional-free-live-webinar-raisetech-1836094",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-science-with-ai-career-roadmap-from-a-working-industry-professional-free-live-webinar-raisetech-1836094",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902063+00:00",
+    "metadata": {
+      "title": "Data Science with AI: Career Roadmap from a Working Industry Professional – Free Live Webinar",
+      "url": "https://unstop.com/workshops-webinars/data-science-with-ai-career-roadmap-from-a-working-industry-professional-free-live-webinar-raisetech-1836094",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/are-you-interview-ready-a-practical-guide-to-cracking-tech-interviews-techbairn-research-1834575": {
+    "title": "Are You Interview-Ready? A Practical Guide to Cracking Tech Interviews",
+    "normalized_title": "are you interviewready a practical guide to cracking tech interviews",
+    "original_url": "https://unstop.com/workshops-webinars/are-you-interview-ready-a-practical-guide-to-cracking-tech-interviews-techbairn-research-1834575",
+    "canonical_url": "https://unstop.com/workshops-webinars/are-you-interview-ready-a-practical-guide-to-cracking-tech-interviews-techbairn-research-1834575",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902076+00:00",
+    "metadata": {
+      "title": "Are You Interview-Ready? A Practical Guide to Cracking Tech Interviews",
+      "url": "https://unstop.com/workshops-webinars/are-you-interview-ready-a-practical-guide-to-cracking-tech-interviews-techbairn-research-1834575",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/crack-software-engineering-interviews-your-roadmap-to-landing-your-dream-tech-job-techbairn-research-1834574": {
+    "title": "Crack Software Engineering Interviews: Your Roadmap to Landing Your Dream Tech Job",
+    "normalized_title": "crack software engineering interviews your roadmap to landing your dream tech job",
+    "original_url": "https://unstop.com/workshops-webinars/crack-software-engineering-interviews-your-roadmap-to-landing-your-dream-tech-job-techbairn-research-1834574",
+    "canonical_url": "https://unstop.com/workshops-webinars/crack-software-engineering-interviews-your-roadmap-to-landing-your-dream-tech-job-techbairn-research-1834574",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902090+00:00",
+    "metadata": {
+      "title": "Crack Software Engineering Interviews: Your Roadmap to Landing Your Dream Tech Job",
+      "url": "https://unstop.com/workshops-webinars/crack-software-engineering-interviews-your-roadmap-to-landing-your-dream-tech-job-techbairn-research-1834574",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/future-of-software-testing-gen-ai-testing-skills-every-qa-engineer-needs-in-2026-raisetech-1836372": {
+    "title": "Future of Software Testing: Gen AI Testing Skills Every QA Engineer Needs in 2026",
+    "normalized_title": "future of software testing gen ai testing skills every qa engineer needs in 2026",
+    "original_url": "https://unstop.com/workshops-webinars/future-of-software-testing-gen-ai-testing-skills-every-qa-engineer-needs-in-2026-raisetech-1836372",
+    "canonical_url": "https://unstop.com/workshops-webinars/future-of-software-testing-gen-ai-testing-skills-every-qa-engineer-needs-in-2026-raisetech-1836372",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902108+00:00",
+    "metadata": {
+      "title": "Future of Software Testing: Gen AI Testing Skills Every QA Engineer Needs in 2026",
+      "url": "https://unstop.com/workshops-webinars/future-of-software-testing-gen-ai-testing-skills-every-qa-engineer-needs-in-2026-raisetech-1836372",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881": {
+    "title": "Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp",
+    "normalized_title": "qspark 20 30day online quantum computing bootcamp",
+    "original_url": "https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881",
+    "canonical_url": "https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-11-30T14:06:29.902124+00:00",
+    "metadata": {
+      "title": "Q-SPARK 2.0 – 30-Day Online Quantum Computing Bootcamp",
+      "url": "https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
