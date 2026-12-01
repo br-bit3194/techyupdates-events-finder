@@ -1,180 +1,4 @@
 {
-  "https://techexevent.com/global": {
-    "title": "TechEx Global",
-    "normalized_title": "techex global",
-    "original_url": "https://techexevent.com/global",
-    "canonical_url": "https://techexevent.com/global",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (SECURITY)",
-    "sent_at": "2026-11-01T10:41:38.209557+00:00",
-    "metadata": {
-      "title": "TechEx Global",
-      "url": "https://techexevent.com/global",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (SECURITY)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://datacentrecongress.com/northamerica": {
-    "title": "Data Centre North America",
-    "normalized_title": "data centre north america",
-    "original_url": "https://datacentrecongress.com/northamerica",
-    "canonical_url": "https://datacentrecongress.com/northamerica",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DATA)",
-    "sent_at": "2026-11-01T10:41:38.209586+00:00",
-    "metadata": {
-      "title": "Data Centre North America",
-      "url": "https://datacentrecongress.com/northamerica",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DATA)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://unstop.com/workshops-webinars/exploring-careers-in-product-and-program-management-integrating-technology-with-management-techbairn--1787578": {
-    "title": "Exploring Careers in Product and Program Management: Integrating Technology with Management",
-    "normalized_title": "exploring careers in product and program management integrating technology with management",
-    "original_url": "https://unstop.com/workshops-webinars/exploring-careers-in-product-and-program-management-integrating-technology-with-management-techbairn--1787578",
-    "canonical_url": "https://unstop.com/workshops-webinars/exploring-careers-in-product-and-program-management-integrating-technology-with-management-techbairn--1787578",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209605+00:00",
-    "metadata": {
-      "title": "Exploring Careers in Product and Program Management: Integrating Technology with Management",
-      "url": "https://unstop.com/workshops-webinars/exploring-careers-in-product-and-program-management-integrating-technology-with-management-techbairn--1787578",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/earn-while-travelling-workshop-roamio-1788648": {
-    "title": "Earn While Travelling Workshop",
-    "normalized_title": "earn while travelling workshop",
-    "original_url": "https://unstop.com/workshops-webinars/earn-while-travelling-workshop-roamio-1788648",
-    "canonical_url": "https://unstop.com/workshops-webinars/earn-while-travelling-workshop-roamio-1788648",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209619+00:00",
-    "metadata": {
-      "title": "Earn While Travelling Workshop",
-      "url": "https://unstop.com/workshops-webinars/earn-while-travelling-workshop-roamio-1788648",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/is-full-stack-development-still-in-demand-exploring-the-future-of-software-careers-techbairn-research-1787580": {
-    "title": "Is Full Stack Development Still in Demand? Exploring the Future of Software Careers",
-    "normalized_title": "is full stack development still in demand exploring the future of software careers",
-    "original_url": "https://unstop.com/workshops-webinars/is-full-stack-development-still-in-demand-exploring-the-future-of-software-careers-techbairn-research-1787580",
-    "canonical_url": "https://unstop.com/workshops-webinars/is-full-stack-development-still-in-demand-exploring-the-future-of-software-careers-techbairn-research-1787580",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209679+00:00",
-    "metadata": {
-      "title": "Is Full Stack Development Still in Demand? Exploring the Future of Software Careers",
-      "url": "https://unstop.com/workshops-webinars/is-full-stack-development-still-in-demand-exploring-the-future-of-software-careers-techbairn-research-1787580",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662": {
-    "title": "13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026)",
-    "normalized_title": "13th interdisciplinary conference on health humanities technology and management research ichtmr 2026",
-    "original_url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
-    "canonical_url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Conferences)",
-    "sent_at": "2026-11-01T10:41:38.209696+00:00",
-    "metadata": {
-      "title": "13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026)",
-      "url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Conferences)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/conferences/international-conference-on-sustainability-through-digital-transformation-maharana-pratap-engineering-colleg-1787008": {
-    "title": "International Conference on Sustainability Through Digital Transformation",
-    "normalized_title": "international conference on sustainability through digital transformation",
-    "original_url": "https://unstop.com/conferences/international-conference-on-sustainability-through-digital-transformation-maharana-pratap-engineering-colleg-1787008",
-    "canonical_url": "https://unstop.com/conferences/international-conference-on-sustainability-through-digital-transformation-maharana-pratap-engineering-colleg-1787008",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Conferences)",
-    "sent_at": "2026-11-01T10:41:38.209709+00:00",
-    "metadata": {
-      "title": "International Conference on Sustainability Through Digital Transformation",
-      "url": "https://unstop.com/conferences/international-conference-on-sustainability-through-digital-transformation-maharana-pratap-engineering-colleg-1787008",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Conferences)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/hands-on-workshop-on-self-balancing-robot-build-code-learn-robotics-hepelancer-1789224": {
-    "title": "Hands-On Workshop on Self-Balancing Robot | Build, Code & Learn Robotics",
-    "normalized_title": "handson workshop on selfbalancing robot build code learn robotics",
-    "original_url": "https://unstop.com/workshops-webinars/hands-on-workshop-on-self-balancing-robot-build-code-learn-robotics-hepelancer-1789224",
-    "canonical_url": "https://unstop.com/workshops-webinars/hands-on-workshop-on-self-balancing-robot-build-code-learn-robotics-hepelancer-1789224",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209723+00:00",
-    "metadata": {
-      "title": "Hands-On Workshop on Self-Balancing Robot | Build, Code & Learn Robotics",
-      "url": "https://unstop.com/workshops-webinars/hands-on-workshop-on-self-balancing-robot-build-code-learn-robotics-hepelancer-1789224",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/career-guidance-for-aspiring-developers-exploring-aiml-research-higher-studies-techbairn-research-1787577": {
-    "title": "Career Guidance for Aspiring Developers: Exploring AI/ML Research & Higher Studies",
-    "normalized_title": "career guidance for aspiring developers exploring aiml research higher studies",
-    "original_url": "https://unstop.com/workshops-webinars/career-guidance-for-aspiring-developers-exploring-aiml-research-higher-studies-techbairn-research-1787577",
-    "canonical_url": "https://unstop.com/workshops-webinars/career-guidance-for-aspiring-developers-exploring-aiml-research-higher-studies-techbairn-research-1787577",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209737+00:00",
-    "metadata": {
-      "title": "Career Guidance for Aspiring Developers: Exploring AI/ML Research & Higher Studies",
-      "url": "https://unstop.com/workshops-webinars/career-guidance-for-aspiring-developers-exploring-aiml-research-higher-studies-techbairn-research-1787577",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/thiravithai-2k26-kongu-engineering-college-1775043": {
-    "title": "Thiravithai 2K26",
-    "normalized_title": "thiravithai 2k26",
-    "original_url": "https://unstop.com/workshops-webinars/thiravithai-2k26-kongu-engineering-college-1775043",
-    "canonical_url": "https://unstop.com/workshops-webinars/thiravithai-2k26-kongu-engineering-college-1775043",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209748+00:00",
-    "metadata": {
-      "title": "Thiravithai 2K26",
-      "url": "https://unstop.com/workshops-webinars/thiravithai-2k26-kongu-engineering-college-1775043",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/tech-careers-in-the-age-of-ai-what-to-learn-how-to-prepare-get-hired-techbairn-1787584": {
-    "title": "Tech Careers in the Age of AI: What to Learn, How to Prepare & Get Hired",
-    "normalized_title": "tech careers in the age of ai what to learn how to prepare get hired",
-    "original_url": "https://unstop.com/workshops-webinars/tech-careers-in-the-age-of-ai-what-to-learn-how-to-prepare-get-hired-techbairn-1787584",
-    "canonical_url": "https://unstop.com/workshops-webinars/tech-careers-in-the-age-of-ai-what-to-learn-how-to-prepare-get-hired-techbairn-1787584",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-01T10:41:38.209764+00:00",
-    "metadata": {
-      "title": "Tech Careers in the Age of AI: What to Learn, How to Prepare & Get Hired",
-      "url": "https://unstop.com/workshops-webinars/tech-careers-in-the-age-of-ai-what-to-learn-how-to-prepare-get-hired-techbairn-1787584",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/from-ideas-to-impact-connecting-technology-strategy-execution-techbairn-research-1792820": {
     "title": "From Ideas to Impact: Connecting Technology, Strategy & Execution",
     "normalized_title": "from ideas to impact connecting technology strategy execution",
@@ -3212,6 +3036,150 @@
       "url": "https://unstop.com/workshops-webinars/q-spark-20-30-day-online-quantum-computing-bootcamp-project-q-research-services-community-1834881",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/computational-fluid-dynamics-workshop-iit-madras-1838553": {
+    "title": "Computational Fluid Dynamics Workshop",
+    "normalized_title": "computational fluid dynamics workshop",
+    "original_url": "https://unstop.com/workshops-webinars/computational-fluid-dynamics-workshop-iit-madras-1838553",
+    "canonical_url": "https://unstop.com/workshops-webinars/computational-fluid-dynamics-workshop-iit-madras-1838553",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724718+00:00",
+    "metadata": {
+      "title": "Computational Fluid Dynamics Workshop",
+      "url": "https://unstop.com/workshops-webinars/computational-fluid-dynamics-workshop-iit-madras-1838553",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/from-manual-tester-to-gen-ai-testing-specialist-skills-tools-roadmap-quality-thought-info-systems-1832312": {
+    "title": "From Manual Tester to Gen AI Testing Specialist: Skills, Tools & Roadmap",
+    "normalized_title": "from manual tester to gen ai testing specialist skills tools roadmap",
+    "original_url": "https://unstop.com/workshops-webinars/from-manual-tester-to-gen-ai-testing-specialist-skills-tools-roadmap-quality-thought-info-systems-1832312",
+    "canonical_url": "https://unstop.com/workshops-webinars/from-manual-tester-to-gen-ai-testing-specialist-skills-tools-roadmap-quality-thought-info-systems-1832312",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724745+00:00",
+    "metadata": {
+      "title": "From Manual Tester to Gen AI Testing Specialist: Skills, Tools & Roadmap",
+      "url": "https://unstop.com/workshops-webinars/from-manual-tester-to-gen-ai-testing-specialist-skills-tools-roadmap-quality-thought-info-systems-1832312",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/cyber-security-demo-session-in-hyderabad-hands-on-cyber-security-training-quality-thought-quality-tho-1836562": {
+    "title": "Cyber Security Demo Session in Hyderabad | Hands-on Cyber Security Training – Quality Thought",
+    "normalized_title": "cyber security demo session in hyderabad handson cyber security training quality thought",
+    "original_url": "https://unstop.com/workshops-webinars/cyber-security-demo-session-in-hyderabad-hands-on-cyber-security-training-quality-thought-quality-tho-1836562",
+    "canonical_url": "https://unstop.com/workshops-webinars/cyber-security-demo-session-in-hyderabad-hands-on-cyber-security-training-quality-thought-quality-tho-1836562",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724763+00:00",
+    "metadata": {
+      "title": "Cyber Security Demo Session in Hyderabad | Hands-on Cyber Security Training – Quality Thought",
+      "url": "https://unstop.com/workshops-webinars/cyber-security-demo-session-in-hyderabad-hands-on-cyber-security-training-quality-thought-quality-tho-1836562",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375": {
+    "title": "Build and Deploy RAG with AWS",
+    "normalized_title": "build and deploy rag with aws",
+    "original_url": "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375",
+    "canonical_url": "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724774+00:00",
+    "metadata": {
+      "title": "Build and Deploy RAG with AWS",
+      "url": "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662": {
+    "title": "13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026)",
+    "normalized_title": "13th interdisciplinary conference on health humanities technology and management research ichtmr 2026",
+    "original_url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
+    "canonical_url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-01T21:41:37.724786+00:00",
+    "metadata": {
+      "title": "13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026)",
+      "url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/career-in-finance-live-session-with-nikhil-gupta-cfa-poonji-vidya-technologies-private-limited-1837801": {
+    "title": "Career in Finance - Live Session with Nikhil Gupta, CFA",
+    "normalized_title": "career in finance live session with nikhil gupta cfa",
+    "original_url": "https://unstop.com/workshops-webinars/career-in-finance-live-session-with-nikhil-gupta-cfa-poonji-vidya-technologies-private-limited-1837801",
+    "canonical_url": "https://unstop.com/workshops-webinars/career-in-finance-live-session-with-nikhil-gupta-cfa-poonji-vidya-technologies-private-limited-1837801",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724797+00:00",
+    "metadata": {
+      "title": "Career in Finance - Live Session with Nikhil Gupta, CFA",
+      "url": "https://unstop.com/workshops-webinars/career-in-finance-live-session-with-nikhil-gupta-cfa-poonji-vidya-technologies-private-limited-1837801",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/career-skill-webinar-series-december-adore-india-1836658": {
+    "title": "Career Skill Webinar Series, December",
+    "normalized_title": "career skill webinar series december",
+    "original_url": "https://unstop.com/workshops-webinars/career-skill-webinar-series-december-adore-india-1836658",
+    "canonical_url": "https://unstop.com/workshops-webinars/career-skill-webinar-series-december-adore-india-1836658",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724805+00:00",
+    "metadata": {
+      "title": "Career Skill Webinar Series, December",
+      "url": "https://unstop.com/workshops-webinars/career-skill-webinar-series-december-adore-india-1836658",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/your-future-in-tech-exploring-careers-in-data-ai-techbairn-1838887": {
+    "title": "Your Future in Tech: Exploring Careers in Data & AI",
+    "normalized_title": "your future in tech exploring careers in data ai",
+    "original_url": "https://unstop.com/workshops-webinars/your-future-in-tech-exploring-careers-in-data-ai-techbairn-1838887",
+    "canonical_url": "https://unstop.com/workshops-webinars/your-future-in-tech-exploring-careers-in-data-ai-techbairn-1838887",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-01T21:41:37.724813+00:00",
+    "metadata": {
+      "title": "Your Future in Tech: Exploring Careers in Data & AI",
+      "url": "https://unstop.com/workshops-webinars/your-future-in-tech-exploring-careers-in-data-ai-techbairn-1838887",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/perspective-10-a-higher-order-thinking-competition-by-writers-haven-writers-haven-1834805": {
+    "title": "Perspective 1.0 | A Higher-Order Thinking Competition by Writers' Haven",
+    "normalized_title": "perspective 10 a higherorder thinking competition by writers haven",
+    "original_url": "https://unstop.com/conferences/perspective-10-a-higher-order-thinking-competition-by-writers-haven-writers-haven-1834805",
+    "canonical_url": "https://unstop.com/conferences/perspective-10-a-higher-order-thinking-competition-by-writers-haven-writers-haven-1834805",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-01T21:41:37.724823+00:00",
+    "metadata": {
+      "title": "Perspective 1.0 | A Higher-Order Thinking Competition by Writers' Haven",
+      "url": "https://unstop.com/conferences/perspective-10-a-higher-order-thinking-competition-by-writers-haven-writers-haven-1834805",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
       "event_type": "Workshop"
     }
   }
