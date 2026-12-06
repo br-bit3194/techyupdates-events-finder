@@ -1,52 +1,4 @@
 {
-  "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463": {
-    "title": "British Parliament",
-    "normalized_title": "british parliament",
-    "original_url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
-    "canonical_url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Conferences)",
-    "sent_at": "2026-11-06T11:14:36.840878+00:00",
-    "metadata": {
-      "title": "British Parliament",
-      "url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Conferences)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/full-stack-python-workshop-quality-thought-info-systems-1796761": {
-    "title": "Full Stack Python Workshop",
-    "normalized_title": "full stack python workshop",
-    "original_url": "https://unstop.com/workshops-webinars/full-stack-python-workshop-quality-thought-info-systems-1796761",
-    "canonical_url": "https://unstop.com/workshops-webinars/full-stack-python-workshop-quality-thought-info-systems-1796761",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-06T11:14:36.840902+00:00",
-    "metadata": {
-      "title": "Full Stack Python Workshop",
-      "url": "https://unstop.com/workshops-webinars/full-stack-python-workshop-quality-thought-info-systems-1796761",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/free-gen-ai-testing-workshop-in-hyderabad-10-november-2026-quality-thought-info-systems-1798299": {
-    "title": "Free Gen AI Testing Workshop in Hyderabad- 10 November 2026",
-    "normalized_title": "free gen ai testing workshop in hyderabad 10 november 2026",
-    "original_url": "https://unstop.com/workshops-webinars/free-gen-ai-testing-workshop-in-hyderabad-10-november-2026-quality-thought-info-systems-1798299",
-    "canonical_url": "https://unstop.com/workshops-webinars/free-gen-ai-testing-workshop-in-hyderabad-10-november-2026-quality-thought-info-systems-1798299",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-06T11:14:36.840919+00:00",
-    "metadata": {
-      "title": "Free Gen AI Testing Workshop in Hyderabad- 10 November 2026",
-      "url": "https://unstop.com/workshops-webinars/free-gen-ai-testing-workshop-in-hyderabad-10-november-2026-quality-thought-info-systems-1798299",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/free-cyber-security-with-ai-workshop-in-hyderabad-11-november-2026-quality-thought-info-systems-1799774": {
     "title": "Free Cyber Security with AI Workshop in Hyderabad | 11 November 2026",
     "normalized_title": "free cyber security with ai workshop in hyderabad 11 november 2026",
@@ -3226,6 +3178,166 @@
     "metadata": {
       "title": "Full Stack Python with Generative AI: Live Demo & Hands-on Technology Workshop",
       "url": "https://unstop.com/workshops-webinars/full-stack-python-with-generative-ai-live-demo-hands-on-technology-workshop-quality-thought-info-syst-1843288",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/the-future-developer-combining-engineering-skills-with-artificial-intelligence-techbairn-1845104": {
+    "title": "The Future Developer: Combining Engineering Skills with Artificial Intelligence",
+    "normalized_title": "the future developer combining engineering skills with artificial intelligence",
+    "original_url": "https://unstop.com/workshops-webinars/the-future-developer-combining-engineering-skills-with-artificial-intelligence-techbairn-1845104",
+    "canonical_url": "https://unstop.com/workshops-webinars/the-future-developer-combining-engineering-skills-with-artificial-intelligence-techbairn-1845104",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233131+00:00",
+    "metadata": {
+      "title": "The Future Developer: Combining Engineering Skills with Artificial Intelligence",
+      "url": "https://unstop.com/workshops-webinars/the-future-developer-combining-engineering-skills-with-artificial-intelligence-techbairn-1845104",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-analytics-with-ai-build-industry-ready-data-analyst-skills-free-webinar-quality-thought-info-sys-1845010": {
+    "title": "Data Analytics with AI: Build Industry-Ready Data Analyst Skills | Free Webinar",
+    "normalized_title": "data analytics with ai build industryready data analyst skills free webinar",
+    "original_url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-build-industry-ready-data-analyst-skills-free-webinar-quality-thought-info-sys-1845010",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-build-industry-ready-data-analyst-skills-free-webinar-quality-thought-info-sys-1845010",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233166+00:00",
+    "metadata": {
+      "title": "Data Analytics with AI: Build Industry-Ready Data Analyst Skills | Free Webinar",
+      "url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-build-industry-ready-data-analyst-skills-free-webinar-quality-thought-info-sys-1845010",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/from-frontend-to-backend-building-the-web-applications-of-tomorrow-techbairn-1845747": {
+    "title": "From Frontend to Backend: Building the Web Applications of Tomorrow",
+    "normalized_title": "from frontend to backend building the web applications of tomorrow",
+    "original_url": "https://unstop.com/workshops-webinars/from-frontend-to-backend-building-the-web-applications-of-tomorrow-techbairn-1845747",
+    "canonical_url": "https://unstop.com/workshops-webinars/from-frontend-to-backend-building-the-web-applications-of-tomorrow-techbairn-1845747",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233190+00:00",
+    "metadata": {
+      "title": "From Frontend to Backend: Building the Web Applications of Tomorrow",
+      "url": "https://unstop.com/workshops-webinars/from-frontend-to-backend-building-the-web-applications-of-tomorrow-techbairn-1845747",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-science-webinar-explore-python-machine-learning-ai-real-time-projects-quality-thought-info-syste-1845025": {
+    "title": "Data Science Webinar: Explore Python, Machine Learning, AI & Real-Time Projects",
+    "normalized_title": "data science webinar explore python machine learning ai realtime projects",
+    "original_url": "https://unstop.com/workshops-webinars/data-science-webinar-explore-python-machine-learning-ai-real-time-projects-quality-thought-info-syste-1845025",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-science-webinar-explore-python-machine-learning-ai-real-time-projects-quality-thought-info-syste-1845025",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233213+00:00",
+    "metadata": {
+      "title": "Data Science Webinar: Explore Python, Machine Learning, AI & Real-Time Projects",
+      "url": "https://unstop.com/workshops-webinars/data-science-webinar-explore-python-machine-learning-ai-real-time-projects-quality-thought-info-syste-1845025",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749": {
+    "title": "Behind Every Great Website: Exploring the World of Backend & Web Development",
+    "normalized_title": "behind every great website exploring the world of backend web development",
+    "original_url": "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749",
+    "canonical_url": "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233233+00:00",
+    "metadata": {
+      "title": "Behind Every Great Website: Exploring the World of Backend & Web Development",
+      "url": "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-quality-thought--1844842": {
+    "title": "Gen AI Development: Build, Evaluate & Deploy Real AI Systems – Technical Deep-Dive Webinar",
+    "normalized_title": "gen ai development build evaluate deploy real ai systems technical deepdive webinar",
+    "original_url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-quality-thought--1844842",
+    "canonical_url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-quality-thought--1844842",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233258+00:00",
+    "metadata": {
+      "title": "Gen AI Development: Build, Evaluate & Deploy Real AI Systems – Technical Deep-Dive Webinar",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-quality-thought--1844842",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093": {
+    "title": "AI Is Changing Software Engineering: Are You Ready for What the Industry Expects?",
+    "normalized_title": "ai is changing software engineering are you ready for what the industry expects",
+    "original_url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233280+00:00",
+    "metadata": {
+      "title": "AI Is Changing Software Engineering: Are You Ready for What the Industry Expects?",
+      "url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813": {
+    "title": "Gen AI Development: Build, Evaluate & Deploy Real AI Systems – Technical Deep-Dive Webinar",
+    "normalized_title": "gen ai development build evaluate deploy real ai systems technical deepdive webinar",
+    "original_url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813",
+    "canonical_url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233302+00:00",
+    "metadata": {
+      "title": "Gen AI Development: Build, Evaluate & Deploy Real AI Systems – Technical Deep-Dive Webinar",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463": {
+    "title": "British Parliament",
+    "normalized_title": "british parliament",
+    "original_url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
+    "canonical_url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-06T12:18:07.233319+00:00",
+    "metadata": {
+      "title": "British Parliament",
+      "url": "https://unstop.com/conferences/british-parliament-image-2027-gls-university-glsu-ahmedabad-gujrat-1794463",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/beyond-ai-tools-what-does-it-take-to-become-an-industry-ready-software-engineer-techbairn-research-1845102": {
+    "title": "Beyond AI Tools: What Does It Take to Become an Industry-Ready Software Engineer?",
+    "normalized_title": "beyond ai tools what does it take to become an industryready software engineer",
+    "original_url": "https://unstop.com/workshops-webinars/beyond-ai-tools-what-does-it-take-to-become-an-industry-ready-software-engineer-techbairn-research-1845102",
+    "canonical_url": "https://unstop.com/workshops-webinars/beyond-ai-tools-what-does-it-take-to-become-an-industry-ready-software-engineer-techbairn-research-1845102",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-06T12:18:07.233338+00:00",
+    "metadata": {
+      "title": "Beyond AI Tools: What Does It Take to Become an Industry-Ready Software Engineer?",
+      "url": "https://unstop.com/workshops-webinars/beyond-ai-tools-what-does-it-take-to-become-an-industry-ready-software-engineer-techbairn-research-1845102",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
