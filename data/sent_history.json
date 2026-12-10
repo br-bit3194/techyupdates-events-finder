@@ -1,68 +1,4 @@
 {
-  "https://unstop.com/conferences/winter-school-2026-iim-ahmedabad-1803196": {
-    "title": "Winter School 2026",
-    "normalized_title": "winter school 2026",
-    "original_url": "https://unstop.com/conferences/winter-school-2026-iim-ahmedabad-1803196",
-    "canonical_url": "https://unstop.com/conferences/winter-school-2026-iim-ahmedabad-1803196",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Conferences)",
-    "sent_at": "2026-11-10T11:28:14.645925+00:00",
-    "metadata": {
-      "title": "Winter School 2026",
-      "url": "https://unstop.com/conferences/winter-school-2026-iim-ahmedabad-1803196",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Conferences)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/india-2047-the-future-of-capital-markets-and-the-global-investment-opportunity-drishti-2026-hosted-by-1802760": {
-    "title": "India 2047: The Future of Capital Markets and the Global Investment Opportunity",
-    "normalized_title": "india 2047 the future of capital markets and the global investment opportunity",
-    "original_url": "https://unstop.com/workshops-webinars/india-2047-the-future-of-capital-markets-and-the-global-investment-opportunity-drishti-2026-hosted-by-1802760",
-    "canonical_url": "https://unstop.com/workshops-webinars/india-2047-the-future-of-capital-markets-and-the-global-investment-opportunity-drishti-2026-hosted-by-1802760",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-10T11:28:14.645956+00:00",
-    "metadata": {
-      "title": "India 2047: The Future of Capital Markets and the Global Investment Opportunity",
-      "url": "https://unstop.com/workshops-webinars/india-2047-the-future-of-capital-markets-and-the-global-investment-opportunity-drishti-2026-hosted-by-1802760",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/free-live-webinar-on-data-analyst-with-ai-quality-thought-info-systems-1803901": {
-    "title": "Free Live Webinar on Data Analyst with AI",
-    "normalized_title": "free live webinar on data analyst with ai",
-    "original_url": "https://unstop.com/workshops-webinars/free-live-webinar-on-data-analyst-with-ai-quality-thought-info-systems-1803901",
-    "canonical_url": "https://unstop.com/workshops-webinars/free-live-webinar-on-data-analyst-with-ai-quality-thought-info-systems-1803901",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-10T11:28:14.645973+00:00",
-    "metadata": {
-      "title": "Free Live Webinar on Data Analyst with AI",
-      "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-data-analyst-with-ai-quality-thought-info-systems-1803901",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/public-speaking-workshop-adore-india-1803003": {
-    "title": "Public Speaking Workshop",
-    "normalized_title": "public speaking workshop",
-    "original_url": "https://unstop.com/workshops-webinars/public-speaking-workshop-adore-india-1803003",
-    "canonical_url": "https://unstop.com/workshops-webinars/public-speaking-workshop-adore-india-1803003",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-10T11:28:14.645986+00:00",
-    "metadata": {
-      "title": "Public Speaking Workshop",
-      "url": "https://unstop.com/workshops-webinars/public-speaking-workshop-adore-india-1803003",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/entrepreneurship-unplugged-ideas-insights-impact-e-cell-kiet-deemed-to-be-university-1804406": {
     "title": "Motivational Expert Sessions by Successful innovators & Entrepreneurs",
     "normalized_title": "motivational expert sessions by successful innovators entrepreneurs",
@@ -3546,6 +3482,166 @@
     "metadata": {
       "title": "Quantum Computing Explained: Explore Qubits, Qiskit & Next-Generation Computing",
       "url": "https://unstop.com/workshops-webinars/quantum-computing-explained-explore-qubits-qiskit-next-generation-computing-quality-thought-info-syst-1849859",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/startup-expo-e-summit-70-iim-amritsar-iim-amritsar-1852154": {
+    "title": "Startup Expo | E-Summit 7.0 | IIM Amritsar",
+    "normalized_title": "startup expo esummit 70 iim amritsar",
+    "original_url": "https://unstop.com/workshops-webinars/startup-expo-e-summit-70-iim-amritsar-iim-amritsar-1852154",
+    "canonical_url": "https://unstop.com/workshops-webinars/startup-expo-e-summit-70-iim-amritsar-iim-amritsar-1852154",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088694+00:00",
+    "metadata": {
+      "title": "Startup Expo | E-Summit 7.0 | IIM Amritsar",
+      "url": "https://unstop.com/workshops-webinars/startup-expo-e-summit-70-iim-amritsar-iim-amritsar-1852154",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/basic-uav-technology-and-careers-in-uav-domain-workshop-indian-institute-of-space-science-and-technol-1826317": {
+    "title": "Basic UAV Technology and Careers in UAV Domain Workshop",
+    "normalized_title": "basic uav technology and careers in uav domain workshop",
+    "original_url": "https://unstop.com/workshops-webinars/basic-uav-technology-and-careers-in-uav-domain-workshop-indian-institute-of-space-science-and-technol-1826317",
+    "canonical_url": "https://unstop.com/workshops-webinars/basic-uav-technology-and-careers-in-uav-domain-workshop-indian-institute-of-space-science-and-technol-1826317",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088735+00:00",
+    "metadata": {
+      "title": "Basic UAV Technology and Careers in UAV Domain Workshop",
+      "url": "https://unstop.com/workshops-webinars/basic-uav-technology-and-careers-in-uav-domain-workshop-indian-institute-of-space-science-and-technol-1826317",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448": {
+    "title": "Playwright with AI Agents, TypeScript / JavaScript & MCP Server",
+    "normalized_title": "playwright with ai agents typescript javascript mcp server",
+    "original_url": "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448",
+    "canonical_url": "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088768+00:00",
+    "metadata": {
+      "title": "Playwright with AI Agents, TypeScript / JavaScript & MCP Server",
+      "url": "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/hr-nexus-xavier-school-of-management-xlri-1852748": {
+    "title": "HR Nexus",
+    "normalized_title": "hr nexus",
+    "original_url": "https://unstop.com/conferences/hr-nexus-xavier-school-of-management-xlri-1852748",
+    "canonical_url": "https://unstop.com/conferences/hr-nexus-xavier-school-of-management-xlri-1852748",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-10T18:40:01.088794+00:00",
+    "metadata": {
+      "title": "HR Nexus",
+      "url": "https://unstop.com/conferences/hr-nexus-xavier-school-of-management-xlri-1852748",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027": {
+    "title": "My 2027 Plan: Make it Happen Night",
+    "normalized_title": "my 2027 plan make it happen night",
+    "original_url": "https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027",
+    "canonical_url": "https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088822+00:00",
+    "metadata": {
+      "title": "My 2027 Plan: Make it Happen Night",
+      "url": "https://unstop.com/workshops-webinars/my-2027-plan-make-it-happen-night-my-2027-plan-make-it-happen-night-the-new-collegetnc-chennai-1853027",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/cyber-security-webinar-2026-ethical-hacking-soc-siem-practical-security-training-quality-thought-qual-1854166": {
+    "title": "Cyber Security Webinar 2026 | Ethical Hacking, SOC, SIEM & Practical Security Training – Quality Thought",
+    "normalized_title": "cyber security webinar 2026 ethical hacking soc siem practical security training quality thought",
+    "original_url": "https://unstop.com/workshops-webinars/cyber-security-webinar-2026-ethical-hacking-soc-siem-practical-security-training-quality-thought-qual-1854166",
+    "canonical_url": "https://unstop.com/workshops-webinars/cyber-security-webinar-2026-ethical-hacking-soc-siem-practical-security-training-quality-thought-qual-1854166",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088853+00:00",
+    "metadata": {
+      "title": "Cyber Security Webinar 2026 | Ethical Hacking, SOC, SIEM & Practical Security Training – Quality Thought",
+      "url": "https://unstop.com/workshops-webinars/cyber-security-webinar-2026-ethical-hacking-soc-siem-practical-security-training-quality-thought-qual-1854166",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/advanced-uav-technology-and-basics-of-remote-sensing-workshop-indian-institute-of-space-science-and-t-1826460": {
+    "title": "Advanced UAV Technology and Basics of Remote Sensing Workshop",
+    "normalized_title": "advanced uav technology and basics of remote sensing workshop",
+    "original_url": "https://unstop.com/workshops-webinars/advanced-uav-technology-and-basics-of-remote-sensing-workshop-indian-institute-of-space-science-and-t-1826460",
+    "canonical_url": "https://unstop.com/workshops-webinars/advanced-uav-technology-and-basics-of-remote-sensing-workshop-indian-institute-of-space-science-and-t-1826460",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088867+00:00",
+    "metadata": {
+      "title": "Advanced UAV Technology and Basics of Remote Sensing Workshop",
+      "url": "https://unstop.com/workshops-webinars/advanced-uav-technology-and-basics-of-remote-sensing-workshop-indian-institute-of-space-science-and-t-1826460",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/are-you-curious-to-learn-in-cybersecurity-want-to-work-in-real-soc-center-quality-thought-1851285": {
+    "title": "Are you curious to learn in Cybersecurity - Want to work in Real (S.O.C) Center ?",
+    "normalized_title": "are you curious to learn in cybersecurity want to work in real soc center",
+    "original_url": "https://unstop.com/workshops-webinars/are-you-curious-to-learn-in-cybersecurity-want-to-work-in-real-soc-center-quality-thought-1851285",
+    "canonical_url": "https://unstop.com/workshops-webinars/are-you-curious-to-learn-in-cybersecurity-want-to-work-in-real-soc-center-quality-thought-1851285",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088881+00:00",
+    "metadata": {
+      "title": "Are you curious to learn in Cybersecurity - Want to work in Real (S.O.C) Center ?",
+      "url": "https://unstop.com/workshops-webinars/are-you-curious-to-learn-in-cybersecurity-want-to-work-in-real-soc-center-quality-thought-1851285",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866": {
+    "title": "AIforce League by Salesforce",
+    "normalized_title": "aiforce league by salesforce",
+    "original_url": "https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866",
+    "canonical_url": "https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088894+00:00",
+    "metadata": {
+      "title": "AIforce League by Salesforce",
+      "url": "https://unstop.com/workshops-webinars/crp-aiforce-league-by-salesforce-salesforce-1846866",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/free-demo-session-data-engineer-azure-training-quality-thought-1854455": {
+    "title": "Free Demo Session – Data Engineer (Azure) Training",
+    "normalized_title": "free demo session data engineer azure training",
+    "original_url": "https://unstop.com/workshops-webinars/free-demo-session-data-engineer-azure-training-quality-thought-1854455",
+    "canonical_url": "https://unstop.com/workshops-webinars/free-demo-session-data-engineer-azure-training-quality-thought-1854455",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-10T18:40:01.088907+00:00",
+    "metadata": {
+      "title": "Free Demo Session – Data Engineer (Azure) Training",
+      "url": "https://unstop.com/workshops-webinars/free-demo-session-data-engineer-azure-training-quality-thought-1854455",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
