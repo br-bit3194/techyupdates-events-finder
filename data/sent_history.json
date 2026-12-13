@@ -1,84 +1,4 @@
 {
-  "https://unstop.com/workshops-webinars/career-growth-excellence-workshop-iit-bombay-1794320": {
-    "title": "IIT Bombay E-Summit’26 Workshop: Career Growth & Excellence",
-    "normalized_title": "iit bombay esummit26 workshop career growth excellence",
-    "original_url": "https://unstop.com/workshops-webinars/career-growth-excellence-workshop-iit-bombay-1794320",
-    "canonical_url": "https://unstop.com/workshops-webinars/career-growth-excellence-workshop-iit-bombay-1794320",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-13T11:19:00.813725+00:00",
-    "metadata": {
-      "title": "IIT Bombay E-Summit’26 Workshop: Career Growth & Excellence",
-      "url": "https://unstop.com/workshops-webinars/career-growth-excellence-workshop-iit-bombay-1794320",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318": {
-    "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
-    "normalized_title": "iit bombay esummit26 workshop generative ai unleashed google cloud ecell iit bombay",
-    "original_url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
-    "canonical_url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-13T11:19:00.813749+00:00",
-    "metadata": {
-      "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
-      "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438": {
-    "title": "From Idea to Scale - Building the AI-Native Startup on Cloud Workshop",
-    "normalized_title": "from idea to scale building the ainative startup on cloud workshop",
-    "original_url": "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438",
-    "canonical_url": "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-13T11:19:00.813762+00:00",
-    "metadata": {
-      "title": "From Idea to Scale - Building the AI-Native Startup on Cloud Workshop",
-      "url": "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/financial-modelling-with-ai-workshop-iit-bombay-1794322": {
-    "title": "IIT Bombay E-Summit’26 Workshop: Financial Modelling with AI",
-    "normalized_title": "iit bombay esummit26 workshop financial modelling with ai",
-    "original_url": "https://unstop.com/workshops-webinars/financial-modelling-with-ai-workshop-iit-bombay-1794322",
-    "canonical_url": "https://unstop.com/workshops-webinars/financial-modelling-with-ai-workshop-iit-bombay-1794322",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-13T11:19:00.813773+00:00",
-    "metadata": {
-      "title": "IIT Bombay E-Summit’26 Workshop: Financial Modelling with AI",
-      "url": "https://unstop.com/workshops-webinars/financial-modelling-with-ai-workshop-iit-bombay-1794322",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/webinar-on-cyber-security-with-ai-in-hyderabad-18-november-2026-quality-thought-info-systems-1808598": {
-    "title": "Webinar on Cyber Security with AI | 18 November 2026",
-    "normalized_title": "webinar on cyber security with ai 18 november 2026",
-    "original_url": "https://unstop.com/workshops-webinars/webinar-on-cyber-security-with-ai-in-hyderabad-18-november-2026-quality-thought-info-systems-1808598",
-    "canonical_url": "https://unstop.com/workshops-webinars/webinar-on-cyber-security-with-ai-in-hyderabad-18-november-2026-quality-thought-info-systems-1808598",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-13T11:19:00.813782+00:00",
-    "metadata": {
-      "title": "Webinar on Cyber Security with AI | 18 November 2026",
-      "url": "https://unstop.com/workshops-webinars/webinar-on-cyber-security-with-ai-in-hyderabad-18-november-2026-quality-thought-info-systems-1808598",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-19-november-2026-quality-thought-info-systems-1810208": {
     "title": "Live Webinar on AI ML with Data Science | 19 November 2026",
     "normalized_title": "live webinar on ai ml with data science 19 november 2026",
@@ -3596,6 +3516,70 @@
       "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-cyber-security-with-ai-quality-thought-info-systems-1857958",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/e-summit-27-campus-ambassador-conference-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860622": {
+    "title": "E-SUMMIT ’27 – Campus Ambassador Conference",
+    "normalized_title": "esummit 27 campus ambassador conference",
+    "original_url": "https://unstop.com/conferences/e-summit-27-campus-ambassador-conference-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860622",
+    "canonical_url": "https://unstop.com/conferences/e-summit-27-campus-ambassador-conference-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860622",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-13T18:08:28.884192+00:00",
+    "metadata": {
+      "title": "E-SUMMIT ’27 – Campus Ambassador Conference",
+      "url": "https://unstop.com/conferences/e-summit-27-campus-ambassador-conference-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860622",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991": {
+    "title": "International Seminar - Dr. Shyama Prasad Mukherjee: Life, Social Philosophy, and Linguistic Thought",
+    "normalized_title": "international seminar dr shyama prasad mukherjee life social philosophy and linguistic thought",
+    "original_url": "https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991",
+    "canonical_url": "https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-13T18:08:28.884224+00:00",
+    "metadata": {
+      "title": "International Seminar - Dr. Shyama Prasad Mukherjee: Life, Social Philosophy, and Linguistic Thought",
+      "url": "https://unstop.com/conferences/international-seminar-dr-shyama-prasad-mukherjee-life-social-philosophy-and-linguistic-thought-jesus-and-mar-1858991",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/startup-expo-e-summit-27-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860631": {
+    "title": "Startup Expo – E-Summit ’27",
+    "normalized_title": "startup expo esummit 27",
+    "original_url": "https://unstop.com/conferences/startup-expo-e-summit-27-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860631",
+    "canonical_url": "https://unstop.com/conferences/startup-expo-e-summit-27-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860631",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-13T18:08:28.884239+00:00",
+    "metadata": {
+      "title": "Startup Expo – E-Summit ’27",
+      "url": "https://unstop.com/conferences/startup-expo-e-summit-27-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860631",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/influencer-summit-2027-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860604": {
+    "title": "Influencer Summit 2027",
+    "normalized_title": "influencer summit 2027",
+    "original_url": "https://unstop.com/conferences/influencer-summit-2027-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860604",
+    "canonical_url": "https://unstop.com/conferences/influencer-summit-2027-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860604",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-13T18:08:28.884251+00:00",
+    "metadata": {
+      "title": "Influencer Summit 2027",
+      "url": "https://unstop.com/conferences/influencer-summit-2027-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860604",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
       "event_type": "Workshop"
     }
   }
