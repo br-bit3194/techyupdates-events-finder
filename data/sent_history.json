@@ -1,68 +1,4 @@
 {
-  "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-19-november-2026-quality-thought-info-systems-1810208": {
-    "title": "Live Webinar on AI ML with Data Science | 19 November 2026",
-    "normalized_title": "live webinar on ai ml with data science 19 november 2026",
-    "original_url": "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-19-november-2026-quality-thought-info-systems-1810208",
-    "canonical_url": "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-19-november-2026-quality-thought-info-systems-1810208",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-14T10:44:11.539817+00:00",
-    "metadata": {
-      "title": "Live Webinar on AI ML with Data Science | 19 November 2026",
-      "url": "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-19-november-2026-quality-thought-info-systems-1810208",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/gen-ai-demo-explore-the-future-of-artificial-intelligence-quality-thought-1810359": {
-    "title": "Gen-AI Demo | Explore the Future of Artificial Intelligence",
-    "normalized_title": "genai demo explore the future of artificial intelligence",
-    "original_url": "https://unstop.com/workshops-webinars/gen-ai-demo-explore-the-future-of-artificial-intelligence-quality-thought-1810359",
-    "canonical_url": "https://unstop.com/workshops-webinars/gen-ai-demo-explore-the-future-of-artificial-intelligence-quality-thought-1810359",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-14T10:44:11.539851+00:00",
-    "metadata": {
-      "title": "Gen-AI Demo | Explore the Future of Artificial Intelligence",
-      "url": "https://unstop.com/workshops-webinars/gen-ai-demo-explore-the-future-of-artificial-intelligence-quality-thought-1810359",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/mock-recruitment-drive-workshop-amity-university-au-noida-1805194": {
-    "title": "Mock Recruitment Drive Workshop",
-    "normalized_title": "mock recruitment drive workshop",
-    "original_url": "https://unstop.com/workshops-webinars/mock-recruitment-drive-workshop-amity-university-au-noida-1805194",
-    "canonical_url": "https://unstop.com/workshops-webinars/mock-recruitment-drive-workshop-amity-university-au-noida-1805194",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-14T10:44:11.539869+00:00",
-    "metadata": {
-      "title": "Mock Recruitment Drive Workshop",
-      "url": "https://unstop.com/workshops-webinars/mock-recruitment-drive-workshop-amity-university-au-noida-1805194",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621": {
-    "title": "Poster Presentation Competition",
-    "normalized_title": "poster presentation competition",
-    "original_url": "https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621",
-    "canonical_url": "https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Conferences)",
-    "sent_at": "2026-11-14T10:44:11.539882+00:00",
-    "metadata": {
-      "title": "Poster Presentation Competition",
-      "url": "https://unstop.com/conferences/poster-presentation-competition-soil-school-of-business-design-1808621",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Conferences)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/live-webinar-on-data-analyst-with-ai-19-november-2026-quality-thought-info-systems-1811348": {
     "title": "Live Webinar on Data Analyst with AI  | 19 November 2026",
     "normalized_title": "live webinar on data analyst with ai 19 november 2026",
@@ -3580,6 +3516,246 @@
       "url": "https://unstop.com/conferences/influencer-summit-2027-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1860604",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094": {
+    "title": "Vision Based Rover Autonomy Workshop",
+    "normalized_title": "vision based rover autonomy workshop",
+    "original_url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
+    "canonical_url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070881+00:00",
+    "metadata": {
+      "title": "Vision Based Rover Autonomy Workshop",
+      "url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/devops-multi-cloud-ai-agents-demo-session-quality-thought-1858142": {
+    "title": "DevOps + Multi-Cloud AI Agents Demo Session",
+    "normalized_title": "devops multicloud ai agents demo session",
+    "original_url": "https://unstop.com/workshops-webinars/devops-multi-cloud-ai-agents-demo-session-quality-thought-1858142",
+    "canonical_url": "https://unstop.com/workshops-webinars/devops-multi-cloud-ai-agents-demo-session-quality-thought-1858142",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070913+00:00",
+    "metadata": {
+      "title": "DevOps + Multi-Cloud AI Agents Demo Session",
+      "url": "https://unstop.com/workshops-webinars/devops-multi-cloud-ai-agents-demo-session-quality-thought-1858142",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/wtf-is-ai-vibe-coding-build-a-fully-dynamic-website-with-me-in-60-minutes-yai-infraventure-1856930": {
+    "title": "WTF is AI Vibe-coding? || Build a fully dynamic website with me in 60 minutes !!",
+    "normalized_title": "wtf is ai vibecoding build a fully dynamic website with me in 60 minutes",
+    "original_url": "https://unstop.com/workshops-webinars/wtf-is-ai-vibe-coding-build-a-fully-dynamic-website-with-me-in-60-minutes-yai-infraventure-1856930",
+    "canonical_url": "https://unstop.com/workshops-webinars/wtf-is-ai-vibe-coding-build-a-fully-dynamic-website-with-me-in-60-minutes-yai-infraventure-1856930",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070932+00:00",
+    "metadata": {
+      "title": "WTF is AI Vibe-coding? || Build a fully dynamic website with me in 60 minutes !!",
+      "url": "https://unstop.com/workshops-webinars/wtf-is-ai-vibe-coding-build-a-fully-dynamic-website-with-me-in-60-minutes-yai-infraventure-1856930",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-free-career-guidance-webinar-quality-thought--1862310": {
+    "title": "Data Science with Python, Machine Learning & Generative AI – Free Career Guidance Webinar",
+    "normalized_title": "data science with python machine learning generative ai free career guidance webinar",
+    "original_url": "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-free-career-guidance-webinar-quality-thought--1862310",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-free-career-guidance-webinar-quality-thought--1862310",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070951+00:00",
+    "metadata": {
+      "title": "Data Science with Python, Machine Learning & Generative AI – Free Career Guidance Webinar",
+      "url": "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-free-career-guidance-webinar-quality-thought--1862310",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/job-search-interview-prep-workshop-production-readiness-council-1862592": {
+    "title": "Job Search & Interview Prep Workshop",
+    "normalized_title": "job search interview prep workshop",
+    "original_url": "https://unstop.com/workshops-webinars/job-search-interview-prep-workshop-production-readiness-council-1862592",
+    "canonical_url": "https://unstop.com/workshops-webinars/job-search-interview-prep-workshop-production-readiness-council-1862592",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070963+00:00",
+    "metadata": {
+      "title": "Job Search & Interview Prep Workshop",
+      "url": "https://unstop.com/workshops-webinars/job-search-interview-prep-workshop-production-readiness-council-1862592",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/python-to-production-discover-end-to-end-full-stack-development-quality-thought-info-systems-1862316": {
+    "title": "Python to Production: Discover End-to-End Full Stack Development",
+    "normalized_title": "python to production discover endtoend full stack development",
+    "original_url": "https://unstop.com/workshops-webinars/python-to-production-discover-end-to-end-full-stack-development-quality-thought-info-systems-1862316",
+    "canonical_url": "https://unstop.com/workshops-webinars/python-to-production-discover-end-to-end-full-stack-development-quality-thought-info-systems-1862316",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070975+00:00",
+    "metadata": {
+      "title": "Python to Production: Discover End-to-End Full Stack Development",
+      "url": "https://unstop.com/workshops-webinars/python-to-production-discover-end-to-end-full-stack-development-quality-thought-info-systems-1862316",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/novel-architecture-and-visual-novel-workshop-indian-institute-of-space-science-and-technology-iist-ke-1823190": {
+    "title": "Novel Architecture and Visual Novel Workshop",
+    "normalized_title": "novel architecture and visual novel workshop",
+    "original_url": "https://unstop.com/workshops-webinars/novel-architecture-and-visual-novel-workshop-indian-institute-of-space-science-and-technology-iist-ke-1823190",
+    "canonical_url": "https://unstop.com/workshops-webinars/novel-architecture-and-visual-novel-workshop-indian-institute-of-space-science-and-technology-iist-ke-1823190",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070987+00:00",
+    "metadata": {
+      "title": "Novel Architecture and Visual Novel Workshop",
+      "url": "https://unstop.com/workshops-webinars/novel-architecture-and-visual-novel-workshop-indian-institute-of-space-science-and-technology-iist-ke-1823190",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/how-to-automate-your-work-flow-with-ai-agents-gen-ai-future-skill-quality-thought-1862074": {
+    "title": "How to Automate your work Flow with AI Agents - GEN AI Future Skill.",
+    "normalized_title": "how to automate your work flow with ai agents gen ai future skill",
+    "original_url": "https://unstop.com/workshops-webinars/how-to-automate-your-work-flow-with-ai-agents-gen-ai-future-skill-quality-thought-1862074",
+    "canonical_url": "https://unstop.com/workshops-webinars/how-to-automate-your-work-flow-with-ai-agents-gen-ai-future-skill-quality-thought-1862074",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.070999+00:00",
+    "metadata": {
+      "title": "How to Automate your work Flow with AI Agents - GEN AI Future Skill.",
+      "url": "https://unstop.com/workshops-webinars/how-to-automate-your-work-flow-with-ai-agents-gen-ai-future-skill-quality-thought-1862074",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193": {
+    "title": "Neural Network Workshop",
+    "normalized_title": "neural network workshop",
+    "original_url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
+    "canonical_url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071009+00:00",
+    "metadata": {
+      "title": "Neural Network Workshop",
+      "url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-sastra-university-kumbakonam-tamil-nadu-1861904": {
+    "title": "My 2027: Make It Happen Night",
+    "normalized_title": "my 2027 make it happen night",
+    "original_url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-sastra-university-kumbakonam-tamil-nadu-1861904",
+    "canonical_url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-sastra-university-kumbakonam-tamil-nadu-1861904",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071019+00:00",
+    "metadata": {
+      "title": "My 2027: Make It Happen Night",
+      "url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-sastra-university-kumbakonam-tamil-nadu-1861904",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/launch-vehicle-design-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823179": {
+    "title": "Launch Vehicle Design Workshop",
+    "normalized_title": "launch vehicle design workshop",
+    "original_url": "https://unstop.com/workshops-webinars/launch-vehicle-design-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823179",
+    "canonical_url": "https://unstop.com/workshops-webinars/launch-vehicle-design-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823179",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071030+00:00",
+    "metadata": {
+      "title": "Launch Vehicle Design Workshop",
+      "url": "https://unstop.com/workshops-webinars/launch-vehicle-design-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823179",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/cubesat-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823027": {
+    "title": "CubeSat Workshop",
+    "normalized_title": "cubesat workshop",
+    "original_url": "https://unstop.com/workshops-webinars/cubesat-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823027",
+    "canonical_url": "https://unstop.com/workshops-webinars/cubesat-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823027",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071039+00:00",
+    "metadata": {
+      "title": "CubeSat Workshop",
+      "url": "https://unstop.com/workshops-webinars/cubesat-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823027",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278": {
+    "title": "Autonomous Control through Reinforcement Learning Workshop",
+    "normalized_title": "autonomous control through reinforcement learning workshop",
+    "original_url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
+    "canonical_url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071050+00:00",
+    "metadata": {
+      "title": "Autonomous Control through Reinforcement Learning Workshop",
+      "url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521": {
+    "title": "Call for Research Papers | National Seminar on Viksit Bharat 2047",
+    "normalized_title": "call for research papers national seminar on viksit bharat 2047",
+    "original_url": "https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521",
+    "canonical_url": "https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-14T19:47:27.071062+00:00",
+    "metadata": {
+      "title": "Call for Research Papers | National Seminar on Viksit Bharat 2047",
+      "url": "https://unstop.com/conferences/call-for-research-papers-national-seminar-on-viksit-bharat-2047-viksit-bharat-committee-cvs-1861521",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/git-github-workshop-technocrats-institute-of-technology-excellence-bhopal-1862643": {
+    "title": "Git & GitHub Workshop",
+    "normalized_title": "git github workshop",
+    "original_url": "https://unstop.com/workshops-webinars/git-github-workshop-technocrats-institute-of-technology-excellence-bhopal-1862643",
+    "canonical_url": "https://unstop.com/workshops-webinars/git-github-workshop-technocrats-institute-of-technology-excellence-bhopal-1862643",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-14T19:47:27.071072+00:00",
+    "metadata": {
+      "title": "Git & GitHub Workshop",
+      "url": "https://unstop.com/workshops-webinars/git-github-workshop-technocrats-institute-of-technology-excellence-bhopal-1862643",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
     }
   }
