@@ -1,20 +1,4 @@
 {
-  "https://unstop.com/workshops-webinars/live-webinar-on-data-analyst-with-ai-19-november-2026-quality-thought-info-systems-1811348": {
-    "title": "Live Webinar on Data Analyst with AI  | 19 November 2026",
-    "normalized_title": "live webinar on data analyst with ai 19 november 2026",
-    "original_url": "https://unstop.com/workshops-webinars/live-webinar-on-data-analyst-with-ai-19-november-2026-quality-thought-info-systems-1811348",
-    "canonical_url": "https://unstop.com/workshops-webinars/live-webinar-on-data-analyst-with-ai-19-november-2026-quality-thought-info-systems-1811348",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-15T11:18:25.931687+00:00",
-    "metadata": {
-      "title": "Live Webinar on Data Analyst with AI  | 19 November 2026",
-      "url": "https://unstop.com/workshops-webinars/live-webinar-on-data-analyst-with-ai-19-november-2026-quality-thought-info-systems-1811348",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://unstop.com/workshops-webinars/live-webinar-on-gcp-data-engineer-quality-thought-info-systems-1812985": {
     "title": "Live Webinar on GCP Data Engineer",
     "normalized_title": "live webinar on gcp data engineer",
@@ -3754,6 +3738,310 @@
     "metadata": {
       "title": "Git & GitHub Workshop",
       "url": "https://unstop.com/workshops-webinars/git-github-workshop-technocrats-institute-of-technology-excellence-bhopal-1862643",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-coding-agents-for-developers-testers-automate-coding-debugging-testing-code-reviews-quality-though-1864630": {
+    "title": "AI Coding Agents for Developers & Testers: Automate Coding, Debugging, Testing & Code Reviews",
+    "normalized_title": "ai coding agents for developers testers automate coding debugging testing code reviews",
+    "original_url": "https://unstop.com/workshops-webinars/ai-coding-agents-for-developers-testers-automate-coding-debugging-testing-code-reviews-quality-though-1864630",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-coding-agents-for-developers-testers-automate-coding-debugging-testing-code-reviews-quality-though-1864630",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121204+00:00",
+    "metadata": {
+      "title": "AI Coding Agents for Developers & Testers: Automate Coding, Debugging, Testing & Code Reviews",
+      "url": "https://unstop.com/workshops-webinars/ai-coding-agents-for-developers-testers-automate-coding-debugging-testing-code-reviews-quality-though-1864630",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/scrum-master-automate-your-scrum-workflows-with-ai-agents-quality-thought-info-systems-1864978": {
+    "title": "Scrum Master: Automate Your Scrum Workflows with AI Agents",
+    "normalized_title": "scrum master automate your scrum workflows with ai agents",
+    "original_url": "https://unstop.com/workshops-webinars/scrum-master-automate-your-scrum-workflows-with-ai-agents-quality-thought-info-systems-1864978",
+    "canonical_url": "https://unstop.com/workshops-webinars/scrum-master-automate-your-scrum-workflows-with-ai-agents-quality-thought-info-systems-1864978",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121230+00:00",
+    "metadata": {
+      "title": "Scrum Master: Automate Your Scrum Workflows with AI Agents",
+      "url": "https://unstop.com/workshops-webinars/scrum-master-automate-your-scrum-workflows-with-ai-agents-quality-thought-info-systems-1864978",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-iit-hyderabad-1853269": {
+    "title": "Bioinformatics in Cancer Research: Genomics, Data Analysis, and Precision Medicine",
+    "normalized_title": "bioinformatics in cancer research genomics data analysis and precision medicine",
+    "original_url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-iit-hyderabad-1853269",
+    "canonical_url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-iit-hyderabad-1853269",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121245+00:00",
+    "metadata": {
+      "title": "Bioinformatics in Cancer Research: Genomics, Data Analysis, and Precision Medicine",
+      "url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-iit-hyderabad-1853269",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/automate-your-work-with-ai-agents-workshop-for-working-professionals-raisetech-1865643": {
+    "title": "Automate Your Work with AI Agents: Workshop for Working Professionals",
+    "normalized_title": "automate your work with ai agents workshop for working professionals",
+    "original_url": "https://unstop.com/workshops-webinars/automate-your-work-with-ai-agents-workshop-for-working-professionals-raisetech-1865643",
+    "canonical_url": "https://unstop.com/workshops-webinars/automate-your-work-with-ai-agents-workshop-for-working-professionals-raisetech-1865643",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121256+00:00",
+    "metadata": {
+      "title": "Automate Your Work with AI Agents: Workshop for Working Professionals",
+      "url": "https://unstop.com/workshops-webinars/automate-your-work-with-ai-agents-workshop-for-working-professionals-raisetech-1865643",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/engineering-your-future-career-guidance-with-industry-experts-go-maven-academy-1862846": {
+    "title": "Engineering Your Future - Career Guidance with Industry Experts",
+    "normalized_title": "engineering your future career guidance with industry experts",
+    "original_url": "https://unstop.com/workshops-webinars/engineering-your-future-career-guidance-with-industry-experts-go-maven-academy-1862846",
+    "canonical_url": "https://unstop.com/workshops-webinars/engineering-your-future-career-guidance-with-industry-experts-go-maven-academy-1862846",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121267+00:00",
+    "metadata": {
+      "title": "Engineering Your Future - Career Guidance with Industry Experts",
+      "url": "https://unstop.com/workshops-webinars/engineering-your-future-career-guidance-with-industry-experts-go-maven-academy-1862846",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/gemini-ai-ignite-2026-mohan-babu-university-tirupati-andhra-pradesh-1864925": {
+    "title": "GEMINI AI IGNITE 2026",
+    "normalized_title": "gemini ai ignite 2026",
+    "original_url": "https://unstop.com/workshops-webinars/gemini-ai-ignite-2026-mohan-babu-university-tirupati-andhra-pradesh-1864925",
+    "canonical_url": "https://unstop.com/workshops-webinars/gemini-ai-ignite-2026-mohan-babu-university-tirupati-andhra-pradesh-1864925",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121277+00:00",
+    "metadata": {
+      "title": "GEMINI AI IGNITE 2026",
+      "url": "https://unstop.com/workshops-webinars/gemini-ai-ignite-2026-mohan-babu-university-tirupati-andhra-pradesh-1864925",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/playwright-automation-with-ai-agents-practical-testing-workflow-automation-quality-thought-1862897": {
+    "title": "Playwright Automation with AI Agents | Practical Testing Workflow Automation",
+    "normalized_title": "playwright automation with ai agents practical testing workflow automation",
+    "original_url": "https://unstop.com/workshops-webinars/playwright-automation-with-ai-agents-practical-testing-workflow-automation-quality-thought-1862897",
+    "canonical_url": "https://unstop.com/workshops-webinars/playwright-automation-with-ai-agents-practical-testing-workflow-automation-quality-thought-1862897",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121287+00:00",
+    "metadata": {
+      "title": "Playwright Automation with AI Agents | Practical Testing Workflow Automation",
+      "url": "https://unstop.com/workshops-webinars/playwright-automation-with-ai-agents-practical-testing-workflow-automation-quality-thought-1862897",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/semiconductor-technology-foundations-fabrication-and-manufacturing-iit-hyderabad-1853271": {
+    "title": "Semiconductor Technology: Foundations, Fabrication, and Manufacturing",
+    "normalized_title": "semiconductor technology foundations fabrication and manufacturing",
+    "original_url": "https://unstop.com/workshops-webinars/semiconductor-technology-foundations-fabrication-and-manufacturing-iit-hyderabad-1853271",
+    "canonical_url": "https://unstop.com/workshops-webinars/semiconductor-technology-foundations-fabrication-and-manufacturing-iit-hyderabad-1853271",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121297+00:00",
+    "metadata": {
+      "title": "Semiconductor Technology: Foundations, Fabrication, and Manufacturing",
+      "url": "https://unstop.com/workshops-webinars/semiconductor-technology-foundations-fabrication-and-manufacturing-iit-hyderabad-1853271",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462": {
+    "title": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents",
+    "normalized_title": "beyond data science automate endtoend workflows with ai coding agents",
+    "original_url": "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462",
+    "canonical_url": "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121307+00:00",
+    "metadata": {
+      "title": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents",
+      "url": "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/free-live-demo-class-hack-your-first-website-legally-yseccyber-institute-1866199": {
+    "title": "Free Live Demo Class: Hack Your First Website Legally",
+    "normalized_title": "free live demo class hack your first website legally",
+    "original_url": "https://unstop.com/workshops-webinars/free-live-demo-class-hack-your-first-website-legally-yseccyber-institute-1866199",
+    "canonical_url": "https://unstop.com/workshops-webinars/free-live-demo-class-hack-your-first-website-legally-yseccyber-institute-1866199",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121318+00:00",
+    "metadata": {
+      "title": "Free Live Demo Class: Hack Your First Website Legally",
+      "url": "https://unstop.com/workshops-webinars/free-live-demo-class-hack-your-first-website-legally-yseccyber-institute-1866199",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564": {
+    "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready",
+    "normalized_title": "data analyst ai agents automate data workflows stay careerready",
+    "original_url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121329+00:00",
+    "metadata": {
+      "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready",
+      "url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/build-your-own-ai-agent-automate-your-work-live-master-webinar-quality-thought-info-systems-1864985": {
+    "title": "Build Your Own AI Agent – Automate Your Work | Live Master Webinar",
+    "normalized_title": "build your own ai agent automate your work live master webinar",
+    "original_url": "https://unstop.com/workshops-webinars/build-your-own-ai-agent-automate-your-work-live-master-webinar-quality-thought-info-systems-1864985",
+    "canonical_url": "https://unstop.com/workshops-webinars/build-your-own-ai-agent-automate-your-work-live-master-webinar-quality-thought-info-systems-1864985",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121343+00:00",
+    "metadata": {
+      "title": "Build Your Own AI Agent – Automate Your Work | Live Master Webinar",
+      "url": "https://unstop.com/workshops-webinars/build-your-own-ai-agent-automate-your-work-live-master-webinar-quality-thought-info-systems-1864985",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/coding-agents-workshop-claude-code-openai-codex-for-every-it-role-quality-thought-info-systems-1864927": {
+    "title": "Coding Agents Workshop: Claude Code & OpenAI Codex for Every IT Role",
+    "normalized_title": "coding agents workshop claude code openai codex for every it role",
+    "original_url": "https://unstop.com/workshops-webinars/coding-agents-workshop-claude-code-openai-codex-for-every-it-role-quality-thought-info-systems-1864927",
+    "canonical_url": "https://unstop.com/workshops-webinars/coding-agents-workshop-claude-code-openai-codex-for-every-it-role-quality-thought-info-systems-1864927",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121355+00:00",
+    "metadata": {
+      "title": "Coding Agents Workshop: Claude Code & OpenAI Codex for Every IT Role",
+      "url": "https://unstop.com/workshops-webinars/coding-agents-workshop-claude-code-openai-codex-for-every-it-role-quality-thought-info-systems-1864927",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/azure-data-engineering-webinar-azure-data-factory-adf-cloud-pipelines-ai-coding-agents-quality-though-1864627": {
+    "title": "Azure Data Engineering Webinar | Azure Data Factory (ADF), Cloud Pipelines & AI Coding Agents",
+    "normalized_title": "azure data engineering webinar azure data factory adf cloud pipelines ai coding agents",
+    "original_url": "https://unstop.com/workshops-webinars/azure-data-engineering-webinar-azure-data-factory-adf-cloud-pipelines-ai-coding-agents-quality-though-1864627",
+    "canonical_url": "https://unstop.com/workshops-webinars/azure-data-engineering-webinar-azure-data-factory-adf-cloud-pipelines-ai-coding-agents-quality-though-1864627",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121366+00:00",
+    "metadata": {
+      "title": "Azure Data Engineering Webinar | Azure Data Factory (ADF), Cloud Pipelines & AI Coding Agents",
+      "url": "https://unstop.com/workshops-webinars/azure-data-engineering-webinar-azure-data-factory-adf-cloud-pipelines-ai-coding-agents-quality-though-1864627",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/beyond-itsm-automation-explore-claude-code-openai-codex-ai-agents-for-servicenow-professionals-qualit-1864539": {
+    "title": "Beyond ITSM Automation: Explore Claude Code, OpenAI Codex & AI Agents for ServiceNow Professionals",
+    "normalized_title": "beyond itsm automation explore claude code openai codex ai agents for servicenow professionals",
+    "original_url": "https://unstop.com/workshops-webinars/beyond-itsm-automation-explore-claude-code-openai-codex-ai-agents-for-servicenow-professionals-qualit-1864539",
+    "canonical_url": "https://unstop.com/workshops-webinars/beyond-itsm-automation-explore-claude-code-openai-codex-ai-agents-for-servicenow-professionals-qualit-1864539",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121378+00:00",
+    "metadata": {
+      "title": "Beyond ITSM Automation: Explore Claude Code, OpenAI Codex & AI Agents for ServiceNow Professionals",
+      "url": "https://unstop.com/workshops-webinars/beyond-itsm-automation-explore-claude-code-openai-codex-ai-agents-for-servicenow-professionals-qualit-1864539",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-agents-for-business-data-analysts-automate-reports-dashboards-and-repetitive-work-quality-thought--1864460": {
+    "title": "AI Agents for Business & Data Analysts: Automate Reports, Dashboards and Repetitive Work",
+    "normalized_title": "ai agents for business data analysts automate reports dashboards and repetitive work",
+    "original_url": "https://unstop.com/workshops-webinars/ai-agents-for-business-data-analysts-automate-reports-dashboards-and-repetitive-work-quality-thought--1864460",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-agents-for-business-data-analysts-automate-reports-dashboards-and-repetitive-work-quality-thought--1864460",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121389+00:00",
+    "metadata": {
+      "title": "AI Agents for Business & Data Analysts: Automate Reports, Dashboards and Repetitive Work",
+      "url": "https://unstop.com/workshops-webinars/ai-agents-for-business-data-analysts-automate-reports-dashboards-and-repetitive-work-quality-thought--1864460",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553": {
+    "title": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo",
+    "normalized_title": "build ai agents to automate gcp data engineering workflows gcp cloud data engineer master course demo",
+    "original_url": "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553",
+    "canonical_url": "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121400+00:00",
+    "metadata": {
+      "title": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo",
+      "url": "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-analytics-with-ai-agents-automate-workflows-explore-future-ready-careers-live-webinar-quality-th-1864326": {
+    "title": "Data Analytics with AI Agents: Automate Workflows & Explore Future-Ready Careers | Live Webinar",
+    "normalized_title": "data analytics with ai agents automate workflows explore futureready careers live webinar",
+    "original_url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-agents-automate-workflows-explore-future-ready-careers-live-webinar-quality-th-1864326",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-agents-automate-workflows-explore-future-ready-careers-live-webinar-quality-th-1864326",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121411+00:00",
+    "metadata": {
+      "title": "Data Analytics with AI Agents: Automate Workflows & Explore Future-Ready Careers | Live Webinar",
+      "url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-agents-automate-workflows-explore-future-ready-careers-live-webinar-quality-th-1864326",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-agent-for-business-analysts-automate-your-ba-workflows-with-ai-coding-agents-quality-thought-info--1864744": {
+    "title": "AI Agent for Business Analysts: Automate Your BA Workflows with AI & Coding Agents",
+    "normalized_title": "ai agent for business analysts automate your ba workflows with ai coding agents",
+    "original_url": "https://unstop.com/workshops-webinars/ai-agent-for-business-analysts-automate-your-ba-workflows-with-ai-coding-agents-quality-thought-info--1864744",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-agent-for-business-analysts-automate-your-ba-workflows-with-ai-coding-agents-quality-thought-info--1864744",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-15T23:33:05.121423+00:00",
+    "metadata": {
+      "title": "AI Agent for Business Analysts: Automate Your BA Workflows with AI & Coding Agents",
+      "url": "https://unstop.com/workshops-webinars/ai-agent-for-business-analysts-automate-your-ba-workflows-with-ai-coding-agents-quality-thought-info--1864744",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
