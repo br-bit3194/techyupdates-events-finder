@@ -1,20 +1,4 @@
 {
-  "https://unstop.com/workshops-webinars/live-webinar-on-gcp-data-engineer-quality-thought-info-systems-1812985": {
-    "title": "Live Webinar on GCP Data Engineer",
-    "normalized_title": "live webinar on gcp data engineer",
-    "original_url": "https://unstop.com/workshops-webinars/live-webinar-on-gcp-data-engineer-quality-thought-info-systems-1812985",
-    "canonical_url": "https://unstop.com/workshops-webinars/live-webinar-on-gcp-data-engineer-quality-thought-info-systems-1812985",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-16T11:50:10.932161+00:00",
-    "metadata": {
-      "title": "Live Webinar on GCP Data Engineer",
-      "url": "https://unstop.com/workshops-webinars/live-webinar-on-gcp-data-engineer-quality-thought-info-systems-1812985",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
   "https://devopsdays.org/events/2027-los-angeles": {
     "title": "DevOpsDay LA",
     "normalized_title": "devopsday la",
@@ -4042,6 +4026,182 @@
     "metadata": {
       "title": "AI Agent for Business Analysts: Automate Your BA Workflows with AI & Coding Agents",
       "url": "https://unstop.com/workshops-webinars/ai-agent-for-business-analysts-automate-your-ba-workflows-with-ai-coding-agents-quality-thought-info--1864744",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/semiconductor-technologies-foundations-fabrication-and-manufacturing-iit-hyderabad-1867730": {
+    "title": "Semiconductor Technologies :Foundations, Fabrication, and Manufacturing",
+    "normalized_title": "semiconductor technologies foundations fabrication and manufacturing",
+    "original_url": "https://unstop.com/workshops-webinars/semiconductor-technologies-foundations-fabrication-and-manufacturing-iit-hyderabad-1867730",
+    "canonical_url": "https://unstop.com/workshops-webinars/semiconductor-technologies-foundations-fabrication-and-manufacturing-iit-hyderabad-1867730",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530258+00:00",
+    "metadata": {
+      "title": "Semiconductor Technologies :Foundations, Fabrication, and Manufacturing",
+      "url": "https://unstop.com/workshops-webinars/semiconductor-technologies-foundations-fabrication-and-manufacturing-iit-hyderabad-1867730",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/gen-ai-testing-explore-ai-powered-software-testing-automation-quality-thought-info-systems-1868104": {
+    "title": "Gen AI Testing: Explore AI-Powered Software Testing & Automation",
+    "normalized_title": "gen ai testing explore aipowered software testing automation",
+    "original_url": "https://unstop.com/workshops-webinars/gen-ai-testing-explore-ai-powered-software-testing-automation-quality-thought-info-systems-1868104",
+    "canonical_url": "https://unstop.com/workshops-webinars/gen-ai-testing-explore-ai-powered-software-testing-automation-quality-thought-info-systems-1868104",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530279+00:00",
+    "metadata": {
+      "title": "Gen AI Testing: Explore AI-Powered Software Testing & Automation",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-explore-ai-powered-software-testing-automation-quality-thought-info-systems-1868104",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-powered-cyber-security-masterclass-learn-real-world-threat-detection-with-an-industry-expert-quali-1868016": {
+    "title": "AI-Powered Cyber Security Masterclass: Learn Real-World Threat Detection with an Industry Expert",
+    "normalized_title": "aipowered cyber security masterclass learn realworld threat detection with an industry expert",
+    "original_url": "https://unstop.com/workshops-webinars/ai-powered-cyber-security-masterclass-learn-real-world-threat-detection-with-an-industry-expert-quali-1868016",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-powered-cyber-security-masterclass-learn-real-world-threat-detection-with-an-industry-expert-quali-1868016",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530290+00:00",
+    "metadata": {
+      "title": "AI-Powered Cyber Security Masterclass: Learn Real-World Threat Detection with an Industry Expert",
+      "url": "https://unstop.com/workshops-webinars/ai-powered-cyber-security-masterclass-learn-real-world-threat-detection-with-an-industry-expert-quali-1868016",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/it-skills-for-2027-automate-your-daily-work-with-ai-agents-live-session-raisetech-1867182": {
+    "title": "IT Skills for 2027: Automate Your Daily Work with AI Agents (Live Session)",
+    "normalized_title": "it skills for 2027 automate your daily work with ai agents live session",
+    "original_url": "https://unstop.com/workshops-webinars/it-skills-for-2027-automate-your-daily-work-with-ai-agents-live-session-raisetech-1867182",
+    "canonical_url": "https://unstop.com/workshops-webinars/it-skills-for-2027-automate-your-daily-work-with-ai-agents-live-session-raisetech-1867182",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530300+00:00",
+    "metadata": {
+      "title": "IT Skills for 2027: Automate Your Daily Work with AI Agents (Live Session)",
+      "url": "https://unstop.com/workshops-webinars/it-skills-for-2027-automate-your-daily-work-with-ai-agents-live-session-raisetech-1867182",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/generative-and-agentic-ai-foundations-frameworks-and-autonomous-application-iit-hyderabad-1867734": {
+    "title": "Generative and  Agentic AI: Foundations,  Frameworks, and Autonomous Application",
+    "normalized_title": "generative and agentic ai foundations frameworks and autonomous application",
+    "original_url": "https://unstop.com/workshops-webinars/generative-and-agentic-ai-foundations-frameworks-and-autonomous-application-iit-hyderabad-1867734",
+    "canonical_url": "https://unstop.com/workshops-webinars/generative-and-agentic-ai-foundations-frameworks-and-autonomous-application-iit-hyderabad-1867734",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530309+00:00",
+    "metadata": {
+      "title": "Generative and  Agentic AI: Foundations,  Frameworks, and Autonomous Application",
+      "url": "https://unstop.com/workshops-webinars/generative-and-agentic-ai-foundations-frameworks-and-autonomous-application-iit-hyderabad-1867734",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/design-your-2027-vision-board-challenge-ies-university-bhopal-1867183": {
+    "title": "Create Your 2027 with Google Gemini – Vision Board & Music Challenge",
+    "normalized_title": "create your 2027 with google gemini vision board music challenge",
+    "original_url": "https://unstop.com/workshops-webinars/design-your-2027-vision-board-challenge-ies-university-bhopal-1867183",
+    "canonical_url": "https://unstop.com/workshops-webinars/design-your-2027-vision-board-challenge-ies-university-bhopal-1867183",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530320+00:00",
+    "metadata": {
+      "title": "Create Your 2027 with Google Gemini – Vision Board & Music Challenge",
+      "url": "https://unstop.com/workshops-webinars/design-your-2027-vision-board-challenge-ies-university-bhopal-1867183",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/corporate-meetup-alglorythm-1856114": {
+    "title": "Corporate meetup",
+    "normalized_title": "corporate meetup",
+    "original_url": "https://unstop.com/conferences/corporate-meetup-alglorythm-1856114",
+    "canonical_url": "https://unstop.com/conferences/corporate-meetup-alglorythm-1856114",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-16T14:40:55.530327+00:00",
+    "metadata": {
+      "title": "Corporate meetup",
+      "url": "https://unstop.com/conferences/corporate-meetup-alglorythm-1856114",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Meetup"
+    }
+  },
+  "https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368": {
+    "title": "Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK",
+    "normalized_title": "call for papers 12th global leadership research conference glrc 2027 hr track",
+    "original_url": "https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368",
+    "canonical_url": "https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-16T14:40:55.530336+00:00",
+    "metadata": {
+      "title": "Call for Papers: 12th Global Leadership Research Conference (GLRC 2027)| HR TRACK",
+      "url": "https://unstop.com/conferences/call-for-papers-12th-global-leadership-research-conference-glrc-2027-hr-track-abs-noida-1867368",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Meetup"
+    }
+  },
+  "https://unstop.com/workshops-webinars/generative-ai-webinar-explore-ai-tools-llms-real-world-applications-quality-thought-quality-thought-i-1868061": {
+    "title": "Generative AI Webinar: Explore AI Tools, LLMs & Real-World Applications | Quality Thought",
+    "normalized_title": "generative ai webinar explore ai tools llms realworld applications quality thought",
+    "original_url": "https://unstop.com/workshops-webinars/generative-ai-webinar-explore-ai-tools-llms-real-world-applications-quality-thought-quality-thought-i-1868061",
+    "canonical_url": "https://unstop.com/workshops-webinars/generative-ai-webinar-explore-ai-tools-llms-real-world-applications-quality-thought-quality-thought-i-1868061",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530344+00:00",
+    "metadata": {
+      "title": "Generative AI Webinar: Explore AI Tools, LLMs & Real-World Applications | Quality Thought",
+      "url": "https://unstop.com/workshops-webinars/generative-ai-webinar-explore-ai-tools-llms-real-world-applications-quality-thought-quality-thought-i-1868061",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/explore-data-science-ai-skills-projects-and-career-opportunities-quality-thought-info-systems-1867217": {
+    "title": "Explore Data Science & AI: Skills, Projects and Career Opportunities",
+    "normalized_title": "explore data science ai skills projects and career opportunities",
+    "original_url": "https://unstop.com/workshops-webinars/explore-data-science-ai-skills-projects-and-career-opportunities-quality-thought-info-systems-1867217",
+    "canonical_url": "https://unstop.com/workshops-webinars/explore-data-science-ai-skills-projects-and-career-opportunities-quality-thought-info-systems-1867217",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530352+00:00",
+    "metadata": {
+      "title": "Explore Data Science & AI: Skills, Projects and Career Opportunities",
+      "url": "https://unstop.com/workshops-webinars/explore-data-science-ai-skills-projects-and-career-opportunities-quality-thought-info-systems-1867217",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/cyber-security-fundamentals-practical-security-skills-live-webinar-by-quality-thought-quality-thought-1868018": {
+    "title": "Cyber Security Fundamentals & Practical Security Skills | Live Webinar by Quality Thought",
+    "normalized_title": "cyber security fundamentals practical security skills live webinar by quality thought",
+    "original_url": "https://unstop.com/workshops-webinars/cyber-security-fundamentals-practical-security-skills-live-webinar-by-quality-thought-quality-thought-1868018",
+    "canonical_url": "https://unstop.com/workshops-webinars/cyber-security-fundamentals-practical-security-skills-live-webinar-by-quality-thought-quality-thought-1868018",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-16T14:40:55.530359+00:00",
+    "metadata": {
+      "title": "Cyber Security Fundamentals & Practical Security Skills | Live Webinar by Quality Thought",
+      "url": "https://unstop.com/workshops-webinars/cyber-security-fundamentals-practical-security-skills-live-webinar-by-quality-thought-quality-thought-1868018",
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
