@@ -1,148 +1,4 @@
 {
-  "https://devopsdays.org/events/2027-los-angeles": {
-    "title": "DevOpsDay LA",
-    "normalized_title": "devopsday la",
-    "original_url": "https://devopsdays.org/events/2027-los-angeles",
-    "canonical_url": "https://devopsdays.org/events/2027-los-angeles",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DEVOPS)",
-    "sent_at": "2026-11-17T12:10:57.556165+00:00",
-    "metadata": {
-      "title": "DevOpsDay LA",
-      "url": "https://devopsdays.org/events/2027-los-angeles",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DEVOPS)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://events.itrevolution.com/2027-portland": {
-    "title": "Enterprise AI Summit",
-    "normalized_title": "enterprise ai summit",
-    "original_url": "https://events.itrevolution.com/2027-portland/",
-    "canonical_url": "https://events.itrevolution.com/2027-portland",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DATA)",
-    "sent_at": "2026-11-17T12:10:57.556202+00:00",
-    "metadata": {
-      "title": "Enterprise AI Summit",
-      "url": "https://events.itrevolution.com/2027-portland/",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DATA)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://unstop.com/workshops-webinars/free-live-webinar-on-azure-data-engineer-quality-thought-info-systems-1815894": {
-    "title": "Free Live Webinar on Azure Data Engineer",
-    "normalized_title": "free live webinar on azure data engineer",
-    "original_url": "https://unstop.com/workshops-webinars/free-live-webinar-on-azure-data-engineer-quality-thought-info-systems-1815894",
-    "canonical_url": "https://unstop.com/workshops-webinars/free-live-webinar-on-azure-data-engineer-quality-thought-info-systems-1815894",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-17T12:10:57.556224+00:00",
-    "metadata": {
-      "title": "Free Live Webinar on Azure Data Engineer",
-      "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-azure-data-engineer-quality-thought-info-systems-1815894",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/crp-pep-agro-stars-pep-stars-2026-pepsico-1687515": {
-    "title": "Pep Agro Stars",
-    "normalized_title": "pep agro stars",
-    "original_url": "https://unstop.com/workshops-webinars/crp-pep-agro-stars-pep-stars-2026-pepsico-1687515",
-    "canonical_url": "https://unstop.com/workshops-webinars/crp-pep-agro-stars-pep-stars-2026-pepsico-1687515",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-17T12:10:57.556242+00:00",
-    "metadata": {
-      "title": "Pep Agro Stars",
-      "url": "https://unstop.com/workshops-webinars/crp-pep-agro-stars-pep-stars-2026-pepsico-1687515",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690": {
-    "title": "Biologically Inspired Robotics Webinar – Nature as an Engineer",
-    "normalized_title": "biologically inspired robotics webinar nature as an engineer",
-    "original_url": "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690",
-    "canonical_url": "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-17T12:10:57.556265+00:00",
-    "metadata": {
-      "title": "Biologically Inspired Robotics Webinar – Nature as an Engineer",
-      "url": "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/cyber-security-with-ai-demo-session-explore-the-future-of-ai-powered-security-quality-thought-1815695": {
-    "title": "Cyber Security with AI Demo Session | Explore the Future of AI-Powered Security",
-    "normalized_title": "cyber security with ai demo session explore the future of aipowered security",
-    "original_url": "https://unstop.com/workshops-webinars/cyber-security-with-ai-demo-session-explore-the-future-of-ai-powered-security-quality-thought-1815695",
-    "canonical_url": "https://unstop.com/workshops-webinars/cyber-security-with-ai-demo-session-explore-the-future-of-ai-powered-security-quality-thought-1815695",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-17T12:10:57.556289+00:00",
-    "metadata": {
-      "title": "Cyber Security with AI Demo Session | Explore the Future of AI-Powered Security",
-      "url": "https://unstop.com/workshops-webinars/cyber-security-with-ai-demo-session-explore-the-future-of-ai-powered-security-quality-thought-1815695",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/build-an-ai-mock-interview-app-that-gives-real-time-feedback-impacteers-1813008": {
-    "title": "Build an AI Mock Interview App That Gives Real-Time Feedback",
-    "normalized_title": "build an ai mock interview app that gives realtime feedback",
-    "original_url": "https://unstop.com/workshops-webinars/build-an-ai-mock-interview-app-that-gives-real-time-feedback-impacteers-1813008",
-    "canonical_url": "https://unstop.com/workshops-webinars/build-an-ai-mock-interview-app-that-gives-real-time-feedback-impacteers-1813008",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-17T12:10:57.556303+00:00",
-    "metadata": {
-      "title": "Build an AI Mock Interview App That Gives Real-Time Feedback",
-      "url": "https://unstop.com/workshops-webinars/build-an-ai-mock-interview-app-that-gives-real-time-feedback-impacteers-1813008",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://aicommunitydays.ai/events/aicd-summit-2026": {
-    "title": "AICD Summit",
-    "normalized_title": "aicd summit",
-    "original_url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-    "canonical_url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DATA)",
-    "sent_at": "2026-11-17T12:10:57.556314+00:00",
-    "metadata": {
-      "title": "AICD Summit",
-      "url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DATA)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://webinale.com/berlin": {
-    "title": "webinale Berlin",
-    "normalized_title": "webinale berlin",
-    "original_url": "https://webinale.com/berlin",
-    "canonical_url": "https://webinale.com/berlin",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (JAVASCRIPT)",
-    "sent_at": "2026-11-17T12:10:57.556324+00:00",
-    "metadata": {
-      "title": "webinale Berlin",
-      "url": "https://webinale.com/berlin",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (JAVASCRIPT)",
-      "event_type": "Call for Papers"
-    }
-  },
   "https://unstop.com/workshops-webinars/quality-thought-data-science-workshop-2026-python-ai-machine-learning-generative-ai-training-in-hyder-1817507": {
     "title": "Quality Thought Data Science Workshop 2026 – Python, AI, Machine Learning & Generative AI Training in Hyderabad",
     "normalized_title": "quality thought data science workshop 2026 python ai machine learning generative ai training in hyderabad",
@@ -4333,6 +4189,166 @@
       "category": "Meetups, Demo Days & CFPs",
       "platform_or_source": "Unstop (Conferences)",
       "event_type": "Meetup"
+    }
+  },
+  "https://events.itrevolution.com/2027-portland": {
+    "title": "Enterprise AI Summit",
+    "normalized_title": "enterprise ai summit",
+    "original_url": "https://events.itrevolution.com/2027-portland/",
+    "canonical_url": "https://events.itrevolution.com/2027-portland",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Confs.tech (DATA)",
+    "sent_at": "2026-12-18T09:54:42.650677+00:00",
+    "metadata": {
+      "title": "Enterprise AI Summit",
+      "url": "https://events.itrevolution.com/2027-portland/",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Confs.tech (DATA)",
+      "event_type": "Call for Papers"
+    }
+  },
+  "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280": {
+    "title": "Data Scientists Automate Your End-to-End Workflow with Coding Agents | Live Course Demo",
+    "normalized_title": "data scientists automate your endtoend workflow with coding agents live course demo",
+    "original_url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
+    "canonical_url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650711+00:00",
+    "metadata": {
+      "title": "Data Scientists Automate Your End-to-End Workflow with Coding Agents | Live Course Demo",
+      "url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817": {
+    "title": "Win a Google Pixel Phone! Ai Challenge",
+    "normalized_title": "win a google pixel phone ai challenge",
+    "original_url": "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817",
+    "canonical_url": "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650729+00:00",
+    "metadata": {
+      "title": "Win a Google Pixel Phone! Ai Challenge",
+      "url": "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-deepeval-ragas-red-teaming-ai-automation-quality-thought-info-systems-1868084": {
+    "title": "Gen AI Testing Workshop : DeepEval, RAGAS, Red Teaming & AI Automation",
+    "normalized_title": "gen ai testing workshop deepeval ragas red teaming ai automation",
+    "original_url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-deepeval-ragas-red-teaming-ai-automation-quality-thought-info-systems-1868084",
+    "canonical_url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-deepeval-ragas-red-teaming-ai-automation-quality-thought-info-systems-1868084",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650744+00:00",
+    "metadata": {
+      "title": "Gen AI Testing Workshop : DeepEval, RAGAS, Red Teaming & AI Automation",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-deepeval-ragas-red-teaming-ai-automation-quality-thought-info-systems-1868084",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/quantum-computing-training-in-hyderabad-learn-quantum-computing-with-quality-thought-quality-thought-1870459": {
+    "title": "Quantum Computing Training in Hyderabad | Learn Quantum Computing with Quality Thought",
+    "normalized_title": "quantum computing training in hyderabad learn quantum computing with quality thought",
+    "original_url": "https://unstop.com/workshops-webinars/quantum-computing-training-in-hyderabad-learn-quantum-computing-with-quality-thought-quality-thought-1870459",
+    "canonical_url": "https://unstop.com/workshops-webinars/quantum-computing-training-in-hyderabad-learn-quantum-computing-with-quality-thought-quality-thought-1870459",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650758+00:00",
+    "metadata": {
+      "title": "Quantum Computing Training in Hyderabad | Learn Quantum Computing with Quality Thought",
+      "url": "https://unstop.com/workshops-webinars/quantum-computing-training-in-hyderabad-learn-quantum-computing-with-quality-thought-quality-thought-1870459",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/genai-with-amazon-bedrock-2-day-free-online-bootcamp-by-learndepth-academy-learn-depth-1870344": {
+    "title": "GenAI with Amazon Bedrock | 2-Day Free Online Bootcamp by LearnDepth Academy",
+    "normalized_title": "genai with amazon bedrock 2day free online bootcamp by learndepth academy",
+    "original_url": "https://unstop.com/workshops-webinars/genai-with-amazon-bedrock-2-day-free-online-bootcamp-by-learndepth-academy-learn-depth-1870344",
+    "canonical_url": "https://unstop.com/workshops-webinars/genai-with-amazon-bedrock-2-day-free-online-bootcamp-by-learndepth-academy-learn-depth-1870344",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650771+00:00",
+    "metadata": {
+      "title": "GenAI with Amazon Bedrock | 2-Day Free Online Bootcamp by LearnDepth Academy",
+      "url": "https://unstop.com/workshops-webinars/genai-with-amazon-bedrock-2-day-free-online-bootcamp-by-learndepth-academy-learn-depth-1870344",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605": {
+    "title": "Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore",
+    "normalized_title": "exclusive mba event accelerate your career at access mba bangalore",
+    "original_url": "https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605",
+    "canonical_url": "https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-18T09:54:42.650783+00:00",
+    "metadata": {
+      "title": "Exclusive MBA Event: Accelerate Your Career at Access MBA Bangalore",
+      "url": "https://unstop.com/conferences/exclusive-mba-event-accelerate-your-career-at-access-mba-bangalore-advent-group-1870605",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/sap-workshop-iste-rait-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1870495": {
+    "title": "SAP Workshop  | ISTE-RAIT",
+    "normalized_title": "sap workshop isterait",
+    "original_url": "https://unstop.com/workshops-webinars/sap-workshop-iste-rait-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1870495",
+    "canonical_url": "https://unstop.com/workshops-webinars/sap-workshop-iste-rait-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1870495",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650795+00:00",
+    "metadata": {
+      "title": "SAP Workshop  | ISTE-RAIT",
+      "url": "https://unstop.com/workshops-webinars/sap-workshop-iste-rait-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1870495",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/playwright-automation-testing-with-javascript-typescript-live-webinar-quality-thought-info-systems-1868075": {
+    "title": "Playwright Automation Testing with JavaScript & TypeScript | Live Webinar",
+    "normalized_title": "playwright automation testing with javascript typescript live webinar",
+    "original_url": "https://unstop.com/workshops-webinars/playwright-automation-testing-with-javascript-typescript-live-webinar-quality-thought-info-systems-1868075",
+    "canonical_url": "https://unstop.com/workshops-webinars/playwright-automation-testing-with-javascript-typescript-live-webinar-quality-thought-info-systems-1868075",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-18T09:54:42.650806+00:00",
+    "metadata": {
+      "title": "Playwright Automation Testing with JavaScript & TypeScript | Live Webinar",
+      "url": "https://unstop.com/workshops-webinars/playwright-automation-testing-with-javascript-typescript-live-webinar-quality-thought-info-systems-1868075",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://webinale.com/berlin": {
+    "title": "webinale Berlin",
+    "normalized_title": "webinale berlin",
+    "original_url": "https://webinale.com/berlin",
+    "canonical_url": "https://webinale.com/berlin",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Confs.tech (JAVASCRIPT)",
+    "sent_at": "2026-12-18T09:54:42.650816+00:00",
+    "metadata": {
+      "title": "webinale Berlin",
+      "url": "https://webinale.com/berlin",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Confs.tech (JAVASCRIPT)",
+      "event_type": "Call for Papers"
     }
   }
 }
