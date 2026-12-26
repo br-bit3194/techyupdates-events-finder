@@ -1,340 +1,4 @@
 {
-  "https://scipy.in/2026": {
-    "title": "SciPy India",
-    "normalized_title": "scipy india",
-    "original_url": "https://scipy.in/2026/",
-    "canonical_url": "https://scipy.in/2026",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (PYTHON)",
-    "sent_at": "2026-11-25T13:16:25.213926+00:00",
-    "metadata": {
-      "title": "SciPy India",
-      "url": "https://scipy.in/2026/",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (PYTHON)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://halfstackconf.com/phoenix": {
-    "title": "HalfStack Phoenix",
-    "normalized_title": "halfstack phoenix",
-    "original_url": "https://halfstackconf.com/phoenix",
-    "canonical_url": "https://halfstackconf.com/phoenix",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (JAVASCRIPT)",
-    "sent_at": "2026-11-25T13:16:25.213963+00:00",
-    "metadata": {
-      "title": "HalfStack Phoenix",
-      "url": "https://halfstackconf.com/phoenix",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (JAVASCRIPT)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://unstop.com/workshops-webinars/placement-sos-2027-why-arent-you-getting-placed-elevate-careers-india-1827044": {
-    "title": "Placement SOS 2027: Why Aren't You Getting Placed?",
-    "normalized_title": "placement sos 2027 why arent you getting placed",
-    "original_url": "https://unstop.com/workshops-webinars/placement-sos-2027-why-arent-you-getting-placed-elevate-careers-india-1827044",
-    "canonical_url": "https://unstop.com/workshops-webinars/placement-sos-2027-why-arent-you-getting-placed-elevate-careers-india-1827044",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214022+00:00",
-    "metadata": {
-      "title": "Placement SOS 2027: Why Aren't You Getting Placed?",
-      "url": "https://unstop.com/workshops-webinars/placement-sos-2027-why-arent-you-getting-placed-elevate-careers-india-1827044",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/qa-engineers-and-developers-workshop-raisetech-1826488": {
-    "title": "QA engineers and developers Workshop",
-    "normalized_title": "qa engineers and developers workshop",
-    "original_url": "https://unstop.com/workshops-webinars/qa-engineers-and-developers-workshop-raisetech-1826488",
-    "canonical_url": "https://unstop.com/workshops-webinars/qa-engineers-and-developers-workshop-raisetech-1826488",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214045+00:00",
-    "metadata": {
-      "title": "QA engineers and developers Workshop",
-      "url": "https://unstop.com/workshops-webinars/qa-engineers-and-developers-workshop-raisetech-1826488",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/nationwide-gram-yuva-shakti-campaign-2026-ks-rangasamy-college-of-technology-ksrct-namakkal-1827631": {
-    "title": "Nationwide Gram Yuva Shakti Campaign 2026",
-    "normalized_title": "nationwide gram yuva shakti campaign 2026",
-    "original_url": "https://unstop.com/workshops-webinars/nationwide-gram-yuva-shakti-campaign-2026-ks-rangasamy-college-of-technology-ksrct-namakkal-1827631",
-    "canonical_url": "https://unstop.com/workshops-webinars/nationwide-gram-yuva-shakti-campaign-2026-ks-rangasamy-college-of-technology-ksrct-namakkal-1827631",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214065+00:00",
-    "metadata": {
-      "title": "Nationwide Gram Yuva Shakti Campaign 2026",
-      "url": "https://unstop.com/workshops-webinars/nationwide-gram-yuva-shakti-campaign-2026-ks-rangasamy-college-of-technology-ksrct-namakkal-1827631",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592": {
-    "title": "The First Offer – Your Roadmap to an IT Career",
-    "normalized_title": "the first offer your roadmap to an it career",
-    "original_url": "https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592",
-    "canonical_url": "https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214082+00:00",
-    "metadata": {
-      "title": "The First Offer – Your Roadmap to an IT Career",
-      "url": "https://unstop.com/workshops-webinars/the-first-offer-your-roadmap-to-an-it-career-fazo-academy-1827592",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/cyber-security-training-in-hyderabad-quality-thought-quality-thought-1828165": {
-    "title": "Cyber Security Training in Hyderabad Quality Thought",
-    "normalized_title": "cyber security training in hyderabad quality thought",
-    "original_url": "https://unstop.com/workshops-webinars/cyber-security-training-in-hyderabad-quality-thought-quality-thought-1828165",
-    "canonical_url": "https://unstop.com/workshops-webinars/cyber-security-training-in-hyderabad-quality-thought-quality-thought-1828165",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214094+00:00",
-    "metadata": {
-      "title": "Cyber Security Training in Hyderabad Quality Thought",
-      "url": "https://unstop.com/workshops-webinars/cyber-security-training-in-hyderabad-quality-thought-quality-thought-1828165",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125": {
-    "title": "Qwen Developer Meetup",
-    "normalized_title": "qwen developer meetup",
-    "original_url": "https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125",
-    "canonical_url": "https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214106+00:00",
-    "metadata": {
-      "title": "Qwen Developer Meetup",
-      "url": "https://unstop.com/workshops-webinars/qwen-developer-meetup-humanoid-builder-1827125",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Meetup"
-    }
-  },
-  "https://io.google/2026": {
-    "title": "Google I/O & Cloud Next 2026",
-    "normalized_title": "google io cloud next 2026",
-    "original_url": "https://io.google/2026/",
-    "canonical_url": "https://io.google/2026",
-    "category": "AI, Cloud & Data Summits",
-    "platform": "Official Google",
-    "sent_at": "2026-11-25T13:16:25.214118+00:00",
-    "metadata": {
-      "title": "Google I/O & Cloud Next 2026",
-      "url": "https://io.google/2026/",
-      "category": "AI, Cloud & Data Summits",
-      "platform_or_source": "Official Google",
-      "event_type": "Summit"
-    }
-  },
-  "https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109": {
-    "title": "From Idea to Market: Product Thinking, User Research & Digital Growth",
-    "normalized_title": "from idea to market product thinking user research digital growth",
-    "original_url": "https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109",
-    "canonical_url": "https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214131+00:00",
-    "metadata": {
-      "title": "From Idea to Market: Product Thinking, User Research & Digital Growth",
-      "url": "https://unstop.com/workshops-webinars/from-idea-to-market-product-thinking-user-research-digital-growth-sri-swarna-varahi-digital-innovatio-1827109",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/build-with-ai-anybody-can-code-rajiv-academy-for-technology-and-management-1827614": {
-    "title": "Build With AI - Anybody Can Code",
-    "normalized_title": "build with ai anybody can code",
-    "original_url": "https://unstop.com/workshops-webinars/build-with-ai-anybody-can-code-rajiv-academy-for-technology-and-management-1827614",
-    "canonical_url": "https://unstop.com/workshops-webinars/build-with-ai-anybody-can-code-rajiv-academy-for-technology-and-management-1827614",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214142+00:00",
-    "metadata": {
-      "title": "Build With AI - Anybody Can Code",
-      "url": "https://unstop.com/workshops-webinars/build-with-ai-anybody-can-code-rajiv-academy-for-technology-and-management-1827614",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://www.nvidia.com/gtc": {
-    "title": "NVIDIA GTC (GPU Technology Conference) 2026",
-    "normalized_title": "nvidia gtc gpu technology conference 2026",
-    "original_url": "https://www.nvidia.com/gtc/",
-    "canonical_url": "https://www.nvidia.com/gtc",
-    "category": "AI, Cloud & Data Summits",
-    "platform": "Official NVIDIA",
-    "sent_at": "2026-11-25T13:16:25.214155+00:00",
-    "metadata": {
-      "title": "NVIDIA GTC (GPU Technology Conference) 2026",
-      "url": "https://www.nvidia.com/gtc/",
-      "category": "AI, Cloud & Data Summits",
-      "platform_or_source": "Official NVIDIA",
-      "event_type": "Summit"
-    }
-  },
-  "https://developer.apple.com/wwdc26": {
-    "title": "Apple Worldwide Developers Conference (WWDC 2026)",
-    "normalized_title": "apple worldwide developers conference wwdc 2026",
-    "original_url": "https://developer.apple.com/wwdc26/",
-    "canonical_url": "https://developer.apple.com/wwdc26",
-    "category": "Developer & Open Source Confs",
-    "platform": "Official Apple",
-    "sent_at": "2026-11-25T13:16:25.214167+00:00",
-    "metadata": {
-      "title": "Apple Worldwide Developers Conference (WWDC 2026)",
-      "url": "https://developer.apple.com/wwdc26/",
-      "category": "Developer & Open Source Confs",
-      "platform_or_source": "Official Apple",
-      "event_type": "Conference"
-    }
-  },
-  "https://unstop.com/workshops-webinars/building-intelligent-nlp-applications-with-hugging-face-transformers-quality-thought-info-systems-1827898": {
-    "title": "Building Intelligent NLP Applications with Hugging Face Transformers",
-    "normalized_title": "building intelligent nlp applications with hugging face transformers",
-    "original_url": "https://unstop.com/workshops-webinars/building-intelligent-nlp-applications-with-hugging-face-transformers-quality-thought-info-systems-1827898",
-    "canonical_url": "https://unstop.com/workshops-webinars/building-intelligent-nlp-applications-with-hugging-face-transformers-quality-thought-info-systems-1827898",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214178+00:00",
-    "metadata": {
-      "title": "Building Intelligent NLP Applications with Hugging Face Transformers",
-      "url": "https://unstop.com/workshops-webinars/building-intelligent-nlp-applications-with-hugging-face-transformers-quality-thought-info-systems-1827898",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-quality-thought-info-systems-1827884": {
-    "title": "Beyond Dashboards: AI-Driven Business Intelligence & Decision Making",
-    "normalized_title": "beyond dashboards aidriven business intelligence decision making",
-    "original_url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-quality-thought-info-systems-1827884",
-    "canonical_url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-quality-thought-info-systems-1827884",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214189+00:00",
-    "metadata": {
-      "title": "Beyond Dashboards: AI-Driven Business Intelligence & Decision Making",
-      "url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-quality-thought-info-systems-1827884",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/how-to-crack-the-live-interviews-at-product-based-companies-quality-thought-quality-thought-info-syst-1826522": {
-    "title": "How To Crack the Live Interviews at Product-Based Companies | Quality Thought",
-    "normalized_title": "how to crack the live interviews at productbased companies quality thought",
-    "original_url": "https://unstop.com/workshops-webinars/how-to-crack-the-live-interviews-at-product-based-companies-quality-thought-quality-thought-info-syst-1826522",
-    "canonical_url": "https://unstop.com/workshops-webinars/how-to-crack-the-live-interviews-at-product-based-companies-quality-thought-quality-thought-info-syst-1826522",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214202+00:00",
-    "metadata": {
-      "title": "How To Crack the Live Interviews at Product-Based Companies | Quality Thought",
-      "url": "https://unstop.com/workshops-webinars/how-to-crack-the-live-interviews-at-product-based-companies-quality-thought-quality-thought-info-syst-1826522",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-raisetech-1826437": {
-    "title": "Beyond Dashboards: AI-Driven Business Intelligence & Decision Making",
-    "normalized_title": "beyond dashboards aidriven business intelligence decision making",
-    "original_url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-raisetech-1826437",
-    "canonical_url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-raisetech-1826437",
-    "category": "Student Tech Fests & Workshops",
-    "platform": "Unstop (Workshops)",
-    "sent_at": "2026-11-25T13:16:25.214214+00:00",
-    "metadata": {
-      "title": "Beyond Dashboards: AI-Driven Business Intelligence & Decision Making",
-      "url": "https://unstop.com/workshops-webinars/beyond-dashboards-ai-driven-business-intelligence-decision-making-raisetech-1826437",
-      "category": "Student Tech Fests & Workshops",
-      "platform_or_source": "Unstop (Workshops)",
-      "event_type": "Workshop"
-    }
-  },
-  "https://build.microsoft.com": {
-    "title": "Microsoft Build 2026",
-    "normalized_title": "microsoft build 2026",
-    "original_url": "https://build.microsoft.com/",
-    "canonical_url": "https://build.microsoft.com",
-    "category": "AI, Cloud & Data Summits",
-    "platform": "Official Microsoft",
-    "sent_at": "2026-11-25T13:16:25.214225+00:00",
-    "metadata": {
-      "title": "Microsoft Build 2026",
-      "url": "https://build.microsoft.com/",
-      "category": "AI, Cloud & Data Summits",
-      "platform_or_source": "Official Microsoft",
-      "event_type": "Conference"
-    }
-  },
-  "https://devopscon.io/muenchen": {
-    "title": "DevOpsCon Munich",
-    "normalized_title": "devopscon munich",
-    "original_url": "https://devopscon.io/muenchen",
-    "canonical_url": "https://devopscon.io/muenchen",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DEVOPS)",
-    "sent_at": "2026-11-25T13:16:25.214236+00:00",
-    "metadata": {
-      "title": "DevOpsCon Munich",
-      "url": "https://devopscon.io/muenchen",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DEVOPS)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://it-security-summit.com/munich": {
-    "title": "IT Security Summit Munich",
-    "normalized_title": "it security summit munich",
-    "original_url": "https://it-security-summit.com/munich",
-    "canonical_url": "https://it-security-summit.com/munich",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (DEVOPS)",
-    "sent_at": "2026-11-25T13:16:25.214247+00:00",
-    "metadata": {
-      "title": "IT Security Summit Munich",
-      "url": "https://it-security-summit.com/munich",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (DEVOPS)",
-      "event_type": "Call for Papers"
-    }
-  },
-  "https://webinale.com/munich": {
-    "title": "webinale Munich",
-    "normalized_title": "webinale munich",
-    "original_url": "https://webinale.com/munich",
-    "canonical_url": "https://webinale.com/munich",
-    "category": "Meetups, Demo Days & CFPs",
-    "platform": "Confs.tech (JAVASCRIPT)",
-    "sent_at": "2026-11-25T13:16:25.214257+00:00",
-    "metadata": {
-      "title": "webinale Munich",
-      "url": "https://webinale.com/munich",
-      "category": "Meetups, Demo Days & CFPs",
-      "platform_or_source": "Confs.tech (JAVASCRIPT)",
-      "event_type": "Call for Papers"
-    }
-  },
   "https://unstop.com/workshops-webinars/foundation-workshop-the-genesis-of-great-ventures-innowave26-centre-for-innovation-and-entrepreneursh-1825410": {
     "title": "Foundation Workshop - The Genesis of Great Ventures",
     "normalized_title": "foundation workshop the genesis of great ventures",
@@ -4413,6 +4077,214 @@
       "category": "Student Tech Fests & Workshops",
       "platform_or_source": "Unstop (Workshops)",
       "event_type": "Workshop"
+    }
+  },
+  "https://www.nvidia.com/gtc": {
+    "title": "NVIDIA GTC (GPU Technology Conference) 2026",
+    "normalized_title": "nvidia gtc gpu technology conference 2026",
+    "original_url": "https://www.nvidia.com/gtc/",
+    "canonical_url": "https://www.nvidia.com/gtc",
+    "category": "AI, Cloud & Data Summits",
+    "platform": "Official NVIDIA",
+    "sent_at": "2026-12-26T10:25:26.245458+00:00",
+    "metadata": {
+      "title": "NVIDIA GTC (GPU Technology Conference) 2026",
+      "url": "https://www.nvidia.com/gtc/",
+      "category": "AI, Cloud & Data Summits",
+      "platform_or_source": "Official NVIDIA",
+      "event_type": "Summit"
+    }
+  },
+  "https://io.google/2026": {
+    "title": "Google I/O & Cloud Next 2026",
+    "normalized_title": "google io cloud next 2026",
+    "original_url": "https://io.google/2026/",
+    "canonical_url": "https://io.google/2026",
+    "category": "AI, Cloud & Data Summits",
+    "platform": "Official Google",
+    "sent_at": "2026-12-26T10:25:26.245484+00:00",
+    "metadata": {
+      "title": "Google I/O & Cloud Next 2026",
+      "url": "https://io.google/2026/",
+      "category": "AI, Cloud & Data Summits",
+      "platform_or_source": "Official Google",
+      "event_type": "Summit"
+    }
+  },
+  "https://developer.apple.com/wwdc26": {
+    "title": "Apple Worldwide Developers Conference (WWDC 2026)",
+    "normalized_title": "apple worldwide developers conference wwdc 2026",
+    "original_url": "https://developer.apple.com/wwdc26/",
+    "canonical_url": "https://developer.apple.com/wwdc26",
+    "category": "Developer & Open Source Confs",
+    "platform": "Official Apple",
+    "sent_at": "2026-12-26T10:25:26.245501+00:00",
+    "metadata": {
+      "title": "Apple Worldwide Developers Conference (WWDC 2026)",
+      "url": "https://developer.apple.com/wwdc26/",
+      "category": "Developer & Open Source Confs",
+      "platform_or_source": "Official Apple",
+      "event_type": "Conference"
+    }
+  },
+  "https://halfstackconf.com/phoenix": {
+    "title": "HalfStack Phoenix",
+    "normalized_title": "halfstack phoenix",
+    "original_url": "https://halfstackconf.com/phoenix",
+    "canonical_url": "https://halfstackconf.com/phoenix",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Confs.tech (JAVASCRIPT)",
+    "sent_at": "2026-12-26T10:25:26.245515+00:00",
+    "metadata": {
+      "title": "HalfStack Phoenix",
+      "url": "https://halfstackconf.com/phoenix",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Confs.tech (JAVASCRIPT)",
+      "event_type": "Call for Papers"
+    }
+  },
+  "https://unstop.com/workshops-webinars/datadecoded-data-engineering-workshop-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1889419": {
+    "title": "DataDecoded - Data Engineering Workshop",
+    "normalized_title": "datadecoded data engineering workshop",
+    "original_url": "https://unstop.com/workshops-webinars/datadecoded-data-engineering-workshop-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1889419",
+    "canonical_url": "https://unstop.com/workshops-webinars/datadecoded-data-engineering-workshop-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1889419",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245529+00:00",
+    "metadata": {
+      "title": "DataDecoded - Data Engineering Workshop",
+      "url": "https://unstop.com/workshops-webinars/datadecoded-data-engineering-workshop-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1889419",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/turn-confusion-into-confidence-free-gen-ai-testing-demo-28th-december-2026-quality-thought-infosystem-1889666": {
+    "title": "Turn Confusion into Confidence: Free Gen AI Testing Demo | 28th December 2026",
+    "normalized_title": "turn confusion into confidence free gen ai testing demo 28th december 2026",
+    "original_url": "https://unstop.com/workshops-webinars/turn-confusion-into-confidence-free-gen-ai-testing-demo-28th-december-2026-quality-thought-infosystem-1889666",
+    "canonical_url": "https://unstop.com/workshops-webinars/turn-confusion-into-confidence-free-gen-ai-testing-demo-28th-december-2026-quality-thought-infosystem-1889666",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245543+00:00",
+    "metadata": {
+      "title": "Turn Confusion into Confidence: Free Gen AI Testing Demo | 28th December 2026",
+      "url": "https://unstop.com/workshops-webinars/turn-confusion-into-confidence-free-gen-ai-testing-demo-28th-december-2026-quality-thought-infosystem-1889666",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-product-trial-kurukshetra-university-ku-kurukshetra-1889659": {
+    "title": "My 2027: Make It Happen Night | Google Gemini Product Trial",
+    "normalized_title": "my 2027 make it happen night google gemini product trial",
+    "original_url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-product-trial-kurukshetra-university-ku-kurukshetra-1889659",
+    "canonical_url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-product-trial-kurukshetra-university-ku-kurukshetra-1889659",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245557+00:00",
+    "metadata": {
+      "title": "My 2027: Make It Happen Night | Google Gemini Product Trial",
+      "url": "https://unstop.com/workshops-webinars/my-2027-make-it-happen-night-google-gemini-product-trial-kurukshetra-university-ku-kurukshetra-1889659",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624": {
+    "title": "AWS Student Community Day : Dehradun",
+    "normalized_title": "aws student community day dehradun",
+    "original_url": "https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624",
+    "canonical_url": "https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Conferences)",
+    "sent_at": "2026-12-26T10:25:26.245569+00:00",
+    "metadata": {
+      "title": "AWS Student Community Day : Dehradun",
+      "url": "https://unstop.com/conferences/aws-student-community-day-dehradun-jb-institute-of-technology-jbit-dehradun-1889624",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Conferences)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://build.microsoft.com": {
+    "title": "Microsoft Build 2026",
+    "normalized_title": "microsoft build 2026",
+    "original_url": "https://build.microsoft.com/",
+    "canonical_url": "https://build.microsoft.com",
+    "category": "AI, Cloud & Data Summits",
+    "platform": "Official Microsoft",
+    "sent_at": "2026-12-26T10:25:26.245582+00:00",
+    "metadata": {
+      "title": "Microsoft Build 2026",
+      "url": "https://build.microsoft.com/",
+      "category": "AI, Cloud & Data Summits",
+      "platform_or_source": "Official Microsoft",
+      "event_type": "Conference"
+    }
+  },
+  "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-01-fintech-data-centers-manathanshala-pvt-ltd-1865414": {
+    "title": "AI Beyond the Obvious  | Track 01 – FinTech & Data Centers",
+    "normalized_title": "ai beyond the obvious track 01 fintech data centers",
+    "original_url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-01-fintech-data-centers-manathanshala-pvt-ltd-1865414",
+    "canonical_url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-01-fintech-data-centers-manathanshala-pvt-ltd-1865414",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245598+00:00",
+    "metadata": {
+      "title": "AI Beyond the Obvious  | Track 01 – FinTech & Data Centers",
+      "url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-01-fintech-data-centers-manathanshala-pvt-ltd-1865414",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345": {
+    "title": "Build with Adaption",
+    "normalized_title": "build with adaption",
+    "original_url": "https://unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345",
+    "canonical_url": "https://unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245610+00:00",
+    "metadata": {
+      "title": "Build with Adaption",
+      "url": "https://unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://unstop.com/workshops-webinars/edcs-startup-clinic-50-iit-delhi-1872968": {
+    "title": "eDC's Startup Clinic 5.0",
+    "normalized_title": "edcs startup clinic 50",
+    "original_url": "https://unstop.com/workshops-webinars/edcs-startup-clinic-50-iit-delhi-1872968",
+    "canonical_url": "https://unstop.com/workshops-webinars/edcs-startup-clinic-50-iit-delhi-1872968",
+    "category": "Student Tech Fests & Workshops",
+    "platform": "Unstop (Workshops)",
+    "sent_at": "2026-12-26T10:25:26.245639+00:00",
+    "metadata": {
+      "title": "eDC's Startup Clinic 5.0",
+      "url": "https://unstop.com/workshops-webinars/edcs-startup-clinic-50-iit-delhi-1872968",
+      "category": "Student Tech Fests & Workshops",
+      "platform_or_source": "Unstop (Workshops)",
+      "event_type": "Workshop"
+    }
+  },
+  "https://webinale.com/munich": {
+    "title": "webinale Munich",
+    "normalized_title": "webinale munich",
+    "original_url": "https://webinale.com/munich",
+    "canonical_url": "https://webinale.com/munich",
+    "category": "Meetups, Demo Days & CFPs",
+    "platform": "Confs.tech (JAVASCRIPT)",
+    "sent_at": "2026-12-26T10:25:26.245651+00:00",
+    "metadata": {
+      "title": "webinale Munich",
+      "url": "https://webinale.com/munich",
+      "category": "Meetups, Demo Days & CFPs",
+      "platform_or_source": "Confs.tech (JAVASCRIPT)",
+      "event_type": "Call for Papers"
     }
   }
 }
